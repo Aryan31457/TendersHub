@@ -1,0 +1,1056 @@
+<html><head>
+	<base target="_self">
+	<title>Government eProcurement System</title>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8"><title>eProcurement System</title><script type="text/javascript">djConfig = {"baseRelativePath":"/eprocure/app?service=asset&path=%2Fgep%2F","preventBackButtonFix":false,"parseWidgets":false,"locale":"en-us"} </script><script type="text/javascript" src="/eprocure/app?service=asset&amp;path=%2Fgep%2Fgep.js"></script></head>
+<!-- BEGIN: HEADER -->
+
+
+
+
+
+
+
+<body onload="MM_preloadImages('images/homeb.png','images/contactb.png','images/sitemapb.png')" onunload="" onpageshow="if (event.persisted) noBack();" ondragstart="return false;" id="Body"><iframe style="border: 0px; width: 1px; height: 1px; position: absolute; bottom: 0px; right: 0px; visibility: visible;" name="djhistory" id="djhistory" src="/eprocure/app?service=asset&amp;path=%2Fgep%2Fiframe_history.html"></iframe><script type="text/javascript" src="/eprocure/app?service=asset&amp;path=%2Fgep%2Fgep2.js"></script>
+<script type="text/javascript">
+dojo.registerModulePath("tapestry", "/eprocure/app?service=asset&path=%2Ftapestry%2F");
+</script>
+<script type="text/javascript" src="/eprocure/app?service=asset&amp;path=%2Ftapestry%2Fcore.js"></script>
+<script type="text/javascript">
+dojo.require("tapestry.namespace");
+tapestry.requestEncoding='UTF-8';
+</script>
+<link rel="stylesheet" type="text/css" href="/eprocure/css/nicgep_web_style.css">
+
+
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="no-cache">
+<meta http-equiv="Expires" content="-1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<noscript>
+	<meta http-equiv="Refresh" content="2;url=https://etenders.gov.in/eprocure/app?page=ErrorNotice&amp;service=page" id="Any"></meta> 
+</noscript>
+<link href="includes/dialog/dialog_box.css" rel="stylesheet" type="text/css">
+<link rel="shortcut icon" href="images/nation.ico">
+<link href="includes/dialog/nicgep_color_theme.css" rel="stylesheet" type="text/css">
+
+
+
+<!-- Javascript -->
+<script language="JavaScript" type="text/JavaScript" src="includes/evaluator.js"></script>
+<script language="javascript" src="includes/MessageDigest.js"></script>
+<script language="JavaScript" type="text/JavaScript" src="includes/dialog/dialog_box.js"></script>
+<!-- End -->
+<script language="JavaScript" type="text/JavaScript">
+<!--
+	function MM_swapImgRestore() { //v3.0
+	  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+	}
+	
+	function MM_preloadImages() { //v3.0
+	  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+	    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+	    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+	}
+	
+	function MM_findObj(n, d) { //v4.01
+	  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+	    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+	  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+	  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+	  if(!x && d.getElementById) x=d.getElementById(n); return x;
+	}
+	
+	function MM_swapImage() { //v3.0
+	  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+	   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+	}
+//-->
+</script>
+
+
+
+
+
+<script type="text/javascript"><!--
+dojo.require("tapestry.event");
+// --></script>
+	
+	<script type="text/javascript">
+
+	if(navigator.appName == 'Microsoft Internet Explorer')
+	{
+	document.onkeydown = fnCheckKeysMIE;
+	}
+	else if(navigator.appName == 'Netscape')
+	{
+	document.onkeydown = fnCheckKeysNMF;
+	}
+	
+	function fnCheckKeysNMF(event)
+	{
+	
+	var e=event? event : window.event;
+	var event_element=e.target? e.target : e.srcElement;
+	
+	if (event.ctrlKey && (event.keyCode==78 || event.keyCode==84 || event.which==78 || event.which==84))
+	{
+	return false;
+	}
+	
+	if (event.altKey && (event.keyCode==37 || event.which==37))
+	{
+	return false;
+	}
+	
+	if (event.keyCode==8 && (event_element.tagName != 'INPUT' && event_element.tagName != 'TEXTAREA'))
+	{
+	return false;
+	}
+	
+	}
+	
+	function fnCheckKeysMIE()
+	{
+	
+	var e=event? event : window.event;
+	var event_element=e.target? e.target : e.srcElement;
+	
+	if (event.ctrlKey && (event.keyCode==78 || event.keyCode==84 || event.which==78 || event.which==84))
+	{
+	return false;
+	}
+	
+	if (event.altKey && (event.keyCode==37 || event.which==37))
+	{
+	return false;
+	}
+	
+	if (event.keyCode==8 && (event_element.tagName != 'INPUT' && event_element.tagName != 'TEXTAREA'))
+	{
+	return false;
+	}
+	
+	}
+
+	window.history.forward();
+	function noBack(){ window.history.forward(); }
+	
+	</script>
+		
+	<div id="content">
+		<table width="1004" height="100%" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#FFFFFF">
+			<tbody><tr>
+				<td valign="top" height="40">
+					<table width="1000" border="0" align="center" cellspacing="0" cellpadding="0">
+    <tbody><tr> 
+    <td>
+		<table width="100%" height="22" border="0" cellpadding="0" cellspacing="0" id="Menu">
+		 <tbody><tr><td width="210" height="22" align="right" class="date topBannerGradient"><a id="link1" name="link1" class="Menu" href="/eprocure/app?page=WebScreenReaderAccess&amp;service=page">Screen Reader Access</a>
+				
+		  </td>
+		</tr></tbody></table>
+		</td>
+		</tr>
+   <tr> 
+    <td width="1005"><img border="0" width="1005" alt="Logo" src="images/topban.png" usemap="#Map" height="83" id="Any_0"></td>
+  </tr>		
+  <tr>
+    <td height="1" class="topBannerLine"></td>
+  </tr>
+
+  <tr> 
+    <td>
+		<table width="100%" height="22" border="0" cellpadding="0" cellspacing="0" id="Menu">
+        <tbody><tr> 
+          <td width="210" height="22" align="center" class="date primaryBg">
+				23-Nov-2026 
+		  </td>
+          <td align="center" class="secondaryBg">
+	           <span id="If">
+					<span id="For">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Search" class="Menu" href="/eprocure/app?page=FrontEndAdvancedSearch&amp;service=page" target="_self">Search</a>
+						</span>
+						<span class="divider1" id="Insert_2">|</span>
+					</span><span id="For_0">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Active Tenders" class="Menu" href="/eprocure/app?page=FrontEndLatestActiveTenders&amp;service=page" target="_self">Active Tenders</a>
+						</span>
+						<span class="divider1" id="Insert_2_0">|</span>
+					</span><span id="For_1">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Tenders by Closing Date" class="Menu" href="/eprocure/app?page=FrontEndListTendersbyDate&amp;service=page" target="_self">Tenders by Closing Date</a>
+						</span>
+						<span class="divider1" id="Insert_2_1">|</span>
+					</span><span id="For_2">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Corrigendum" class="Menu" href="/eprocure/app?page=FrontEndLatestActiveCorrigendums&amp;service=page" target="_self">Corrigendum</a>
+						</span>
+						<span class="divider1" id="Insert_2_2">|</span>
+					</span><span id="For_3">
+						
+		             	 <span>
+							<a id="link1" name="link1" title="Results of Tenders" class="Menu" href="/eprocure/app?page=ResultOfTenders&amp;service=page" target="_self">Results of Tenders</a>
+						</span>
+						
+					</span>
+	          </span>
+	          
+          </td>
+          <td width="215" valign="middle" class="primaryBg">
+			<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+              <tbody><tr> 
+                <td width="28%"><div align="center"><a id="homeLink" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image4','','images/homeb.png',1)" page="Home" href="/eprocure/app?service=restart"><img src="images/homea.png" alt="Home" name="Image4" width="47" height="18" border="0"></a></div></td>
+                <td width="40%"><div align="center"><a id="PageLink_6" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image5','','images/contactb.png',1)" href="/eprocure/app?page=FrontEndContactUs&amp;service=page"><img src="images/contacta.png" alt="Contact Us" name="Image5" width="78" height="18" border="0"></a></div></td>
+                <td width="32%"><div align="center"><a id="PageLink_7" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image6','','images/sitemapb.png',1)" href="/eprocure/app?page=SiteMap&amp;service=page"><img src="images/sitemapa.png" alt="Sitemap" name="Image6" width="63" height="18" border="0"></a></div></td>                 
+              </tr>
+            </tbody></table></td>
+        </tr>
+      </tbody></table></td>
+  </tr>
+  <tr>
+	<td>
+		<table width="100%" cellspacing="0" cellpadding="0">
+	<tbody><tr>
+		<td class="notice" width="20" align="right"><img src="images/notice.png" width="15" height="16" alt="Notices"> </td>
+		<td class="notice_strip">
+			<marquee align="left" id="gepNotice" onmouseover="this.stop();" onmouseout="this.start();" scrolldelay="200">
+				
+				<span>
+					Government eProcurement System
+				</span>
+			</marquee>
+		</td>
+	</tr>
+</tbody></table>
+	</td>
+  </tr>
+</tbody></table>
+<map name="Map">
+  <a id="PageLink_8" shape="circle" coords="43,43,37" href="/eprocure/app?page=Home&amp;service=page"></a>
+</map>
+
+				</td>
+			</tr>
+			<tr>
+				<td valign="top">
+					<table width="100%" height="100%" cellspacing="0" cellpadding="0" border="0">
+						<tbody><tr>
+
+							<td width="214" class="navigation"><script language="javascript">
+
+	// Script to view document in popup
+	function popup(mylink, windowname)
+	{
+		if (! window.focus)return true;
+		var href;
+		if (typeof(mylink) == 'string')
+	 		href=mylink;
+		else
+			href=mylink.href;
+			window.open(href, "Popup", 'location=no, scrollbars=yes, toolbar=no, width=700, height=550, directories=no, menubar=no, resizable=yes, status=no, titlebar=yes');
+			return false;   
+	}
+
+</script>
+
+<table width="100%" height="100%" cellspacing="0" cellpadding="0" class="left_nav">	
+	
+	<tbody><tr> 
+         <td height="10"></td>
+     </tr>
+     	
+	<tr>
+		<td valign="top">
+			<span id="If_2">
+					</span><span id="If_0_4">
+							<span id="If_3">
+			             		</span></span><span id="If_0_5">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_6">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_7">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_8">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_9">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_10">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_11">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_12">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_13">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_14">
+							
+			             	 <span>
+				             	 </span></span><span id="If_0_16">
+							
+			             	 <span>
+				             	 </span></span><span id="If_15">
+					</span><table width="214" border="0" cellspacing="0" cellpadding="0">
+				<tbody><tr id="For_5">
+						</tr><tr> 
+					             	<td height="37" background="images/textbg.png" align="center"><a id="GenericLink" rel="noopener noreferrer" title="MIS Reports" class="link1" href="https://gepnicreports.gov.in/eprocreports/etenders/" target="_blank">MIS Reports</a></td>
+					             </tr>
+			             	 
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_6">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink" title="Tenders by Location" class="link1" href="/eprocure/app?page=FrontEndTendersByLocation&amp;service=page" target="_self">Tenders by Location</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_7">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_0" title="Tenders by Organisation" class="link1" href="/eprocure/app?page=FrontEndTendersByOrganisation&amp;service=page" target="_self">Tenders by Organisation</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_8">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_1" title="Tenders by Classification" class="link1" href="/eprocure/app?page=FrontEndTendersByClassification&amp;service=page" target="_self">Tenders by Classification</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_9">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_2" title="Tenders in Archive" class="link1" href="/eprocure/app?page=FrontEndTendersInArchive&amp;service=page" target="_self">Tenders in Archive</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_10">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_3" title="Tenders Status" class="link1" href="/eprocure/app?page=WebTenderStatusLists&amp;service=page" target="_self">Tenders Status</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_11">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_4" title="Cancelled/Retendered" class="link1" href="/eprocure/app?page=WebCancelledTenderLists&amp;service=page" target="_self">Cancelled/Retendered</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_12">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_5" title="Downloads" class="link1" href="/eprocure/app?page=StandardBiddingDocuments&amp;service=page" target="_self">Downloads</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_13">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_9" title="D" class="link1" href="/eprocure/app?page=FrontEndDebarmentList&amp;service=page" target="_self">Debarment List</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_14">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_10" title="Announcements" class="link1" href="/eprocure/app?page=WebAnnouncements&amp;service=page" target="_self">Announcements</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_15">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_11" title="Awards" class="link1" href="/eprocure/app?page=WebAwards&amp;service=page" target="_self">Awards</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_16">
+						
+					</tr><tr id="For_17">
+						</tr><tr> 
+				                	<td height="37" background="images/textbg.png" align="center"><a id="PageLink_12" title="Site compatibility" class="link1" href="/eprocure/app?page=SiteComp&amp;service=page" target="_self">Site compatibility</a></td>
+				             	 </tr>
+			             	 
+			             	 
+			             	 <tr> 
+				                <td height="10"></td>
+				             </tr>
+			             	 
+						
+					<tr id="For_18">
+						
+					</tr><tr id="For_19">
+						
+					</tr><tr id="For_20">
+						
+					</tr>
+					
+					<tr> 
+		                <td height="10"></td>
+		             </tr>
+				
+				
+				<tr> 
+	               		<td height="30" align="center">
+							<table width="160" height="114" border="0" align="center" cellpadding="0" cellspacing="0">
+								<tbody><tr id="For_22"> 
+				             		</tr><tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0" rel="noopener noreferrer" title="link" href="https://gepnic.gov.in" target="_blank"><img border="0" width="160" src="images/Gepnic Logo.png" height="34" id="Any_1"></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 <tr id="For_23"> 
+				             		</tr><tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_0" rel="noopener noreferrer" title="National Portal of India - External Link that open in a new window" href="http://india.gov.in" target="_blank"><img border="0" width="160" src="images/indiagovin.png" height="34" id="Any_2"></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 <tr id="For_24"> 
+				             		</tr><tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_1" rel="noopener noreferrer" title="Government e-Marketing of India - External link that opens in a new window" href="https://gem.gov.in" target="_blank"><img border="0" width="160" src="images/gem.png" height="34" id="Any_3"></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 <tr id="For_25"> 
+				             		</tr><tr>
+				             			<td height="15" valign="top"><a id="GenericLink_0_2" rel="noopener noreferrer" title="Central Public Procurement Portal - External Link that opens in a new Window" href="http://eprocure.gov.in/cppp" target="_blank"><img border="0" width="160" src="images/cppp-img.png" height="34" id="Any_4"></a></td>
+				             		</tr>
+				             		 <tr> 
+						                <td height="10"></td>
+						             </tr>
+				             	 
+							</tbody></table>
+				 		</td>
+	             	</tr>					
+					
+				
+				<tr> 
+					<td height="30" align="center">&nbsp;</td>
+			  	</tr>							
+			  	
+			</tbody></table>
+		</td>
+	</tr>
+	
+</tbody></table></td>
+							<td class="page_content" valign="top">
+							<!-- Page content starts here -->
+								
+
+	
+	<table width="100%" height="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+		<tbody><tr>
+			<td valign="top" height="100%">
+				<!-- Page Content -->
+					<!-- Content Area -->
+					<table width="100%" cellspacing="0" cellpadding="0" border="0" height="100%">
+						<tbody><tr>
+							<td class="page_content" height="100%" valign="top">
+								<div style="display:none;" id="LatestActiveTendershidden"><input type="hidden" name="formids" value="tokenSecret,If_17,TenderId,TenderTitle,size,captchaText,captcha,Submit,If_0_21,iterRows_0,If_19,If_21,If_23,If_25,If_27,If_29,If_31,If_33,If_35,If_37,If_39,If_41,If_43,If_45,If_47">
+<input type="hidden" name="seedids" value="ZH4sIAAAAAAAAAF1PS67CMAwsC27iZRZN+W6pxE8qCPGQ3rIqxUBEsasmIMGZuBp3eG7DQ4hNMpOJxzOPZ9C+B0Fr1pooi9XV5AihKrNDfeV8LpmQXIPJZYawEmzRWsNUo1KOX9zGXO0aaU7i4kD31c8Ri0JeRnSDnop5d/NfN1zGGXmjwtBJizrf1xMTriAaCElDiEI1LiyCHr4sUw3dfxgJPPIZExkXl5WkrWHa/yQDv27Jznd6C0MvJLh3C6SLsClKHJN/2YHufCoSqqPWSNLzVSbJHFo3yp254qYRLIR/C8OVdlEBAAA=">
+<input type="hidden" name="component" value="LatestActiveTenders">
+<input type="hidden" name="page" value="FrontEndLatestActiveTenders">
+<input type="hidden" name="service" value="direct">
+<input type="hidden" name="session" value="T">
+<input type="hidden" name="submitmode" value="">
+<input type="hidden" name="submitname" value="">
+<input type="hidden" name="tokenSecret" id="tokenSecret" value="SL8ojy4exveWgFbu/FAfFOKPDY41A4WuTH/NAOzYheOLkiYHvzDrgUfmgLCN/CPrO">
+<input type="hidden" name="If_17" value="F">
+<input type="hidden" name="If_0_21" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAF1Tv2/TQBS+pK2EmrYqpSvSCSakxnWckqZlchOoUhynalIGlurqXNOjjs/cvaSNVKGywNChHQAxMDAwduM/YEOCkQ0JhFhhRQIG7mxXjfFkf/re+348+ewHGpMCGR3eNwLmGR0aGvt0WzKgBg2AwcBwCFAJtgesT1s0aFMhX/xdPvn8srybRVMOynk+lyzoVBUP0IzzgPTJvE+CznwThMJvOWjC4wEI4oHmPESPUCbChGAdtbDXlYCuDM2tcO5TEqjB8TYNiYCuspKMZVkb0PQQ2eGRRI6HNEhcJNRc2Nv2mdwdgkZkwNNatQBohwq1YRKicCtEMq/W1gMjDroUg/G33hl/b9Adl6ehFgOfpqF7xO/9V0mVK09UJ9vnYq8GtJtIHYSAZs3FfJV6ecu0StgsLpsmXq8DyllzVnlu4eZcwbLUrS7rbYbeZiRFfcTi6NOr3z+zKHMfjfW16kGIAG00mI9J0MYugZ4gPl4lEle4CLkgwHiAHdZVh24fHm5u2C5ed2y3hfO44a5WYihfr+Pm7Uqr1nATXOlPXehH3R9/P/1wcv2LEl87Fxdo+oLk9rrbVDw5e3419+zrcRYh5U0/Y41rOnI5FbkYR561inmX92O4UNBN2PV09uRwM99ev/n1+GlZydfO5XWhk0ohI/XbRKQ2ejqvLqH3bekcW9ZSeXFhaasAaHzTLtlNq2SaS4Du2vUK3uECVynkQXD1T0jcJXsU32GCRmXqEpsDqU4XEYt4QImQmEBUEN4UJMDryiLIVA3x5Y/evlu7sfdnVNmtpuzavfc+Vj6HLKuC/gEyP9F1nwMAAA==">
+<input type="hidden" name="If_19" value="F">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAI1SPWzTQBS+po0EpK1K6VrJiAlEbCdpflqmtIlIWjdFUBhYqot9dY7ad+buxS0LKgsMHdoBEAMDA2M3dgZmGNmQQIgVViRg4M5J1ZgJ64a7T+99P+/5+DvKSoFMn8cmo67pk8jcJV1JgZiEAYUHpoOBSKi7QGOySZhHhHz+Z+nw04taL4OmHZRzAy4p8xuqDtCscw/H2Aow861bIBR+zUGTLmcgsAu65j56iMYSTAjqK8J+KAFdGOlb5jwgmKnGcx6JsIBQWRm2ZagHaGak2OGJRI5HhA1dDEtzUb8bUNkbgcYl42mtNgPiE6EYpiAJt4wldduebhh30JkBOHhrzsH7Jtnu8DS0SSEgaegODvr/jKTBlSeik+1ysdMGEg6l9iJAc4VyvkHcfNEuVgy7tGTbxo11QGfL1au2rY6tNnVec5mayxyO6YMh9j++/PUjg8buomysNfciBOh6hwvoGU0sgQhmtDDzqCvwNkhDXZN3wHkojQaJScAjPWRjhYuICwyUM8OhofoNPCU6fSqajPvg29H7w0ufleLqiaJAM6dFnX7YJeLx8bP53NMvBxmElCH9ZTfmdcpKKmVpkHKuWMp3eDyAC7aG6+vpwMNdzX599frnoyc1Jd8+kdcznFIKGalvk4naxNEVtWvNt9VptlqNreJirbqwsFUAdDEBVqy6F1JmNTfa1hqJjTUeWMXFslWtVIr/UyNToQer3X/zbvXyzu8JZa6RMle//banXY0YVOP4C69020eAAwAA">
+<input type="hidden" name="If_21" value="F">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAF1TMU8UQRgdDkjUA4JIazIJlcnt3u3iAmJ13F28g+XcAFrYkGFvOEZ2Z9aZ2QOSi8FCLSiwUGJhYWFJ5z+wVRsTOxONsdXGwkQtnNlb4Natdt9+3/fe997M8XcwLDgw26xjUuKbbRyZO3hDEIlNTCWRe6aLJBay7EvSwWuYtjAXR3/nDz89n9vKgTEX5P2ACULbVVUnwYR7F3VQMUC0XVyVXOHXXTDiMyo58qWuuQfug4EE45y01cA4FBJc6utbYCzAiKrGCy0cIS5DJSVty5GWBON9xS5LKPIswjRVkZbmo3gjIGKrDxoUlGW5GlTiNuZqwqhMlltAgviNlm4YdMG5Htj71jN73yt4s8my0BqRAc5Ct1EQ/2dJlSlNWG+2w/h2Q+IwpdqNJJi0LaOKfcMu2TOwdHW+VILesgTnLavg2IVZx1FJXdSzTD3LTG16D/n+xxe/f+TAwB0w3NGcu9GABA+bjMstWENCYk5hLcC+ysOHHtvBHFYYjxhHkjAKXRKqvFvd7hKLSEBgfa/FWV+DYpNGWQgUQgM2azWvcrPbraSRQkRb0OPMjznWORlL9ZoHTwuV5LEzyUlYB9+evDuc+qz0Lp7o5WD8rKgZhxuYPzp+djn/9MtBDoDdCOhnuPlWe2RnPLKcxKNJe9posk4PtkrztgPLy1m70qQnvr589evB4zlF3zih1wmMKoZBod9GErahww/qpOh568km6/a1uRlnZt2SYGqp7q0WK9Qr6t+GPVt0pmdhVZrQnjYty9SoBLUVdXaJvgGQbcIQEQpvxOomwTqLBYZIpg6pKAJG9wpQTy3AWyFXJglWgInjImNN7/jsv36zeGX7z5BaoZpZoWwd/dTa+9ZQpv0DzdtyMOQDAAA=">
+<input type="hidden" name="If_23" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAG1Sv28TMRh100YC0lZt6YYQlpiQej9y1yZpmdJcJRIlKYKKoUvlXtyL6cU+fF/SIEWoLDB0KAMgBgYGxm78B8wgISEGJCQQYoUVCRiwk5TmgJvOz+9773vf56OvKB1LZAaiY3LmmwGNzD26HTOgJuXA4LZZJUBjKPrAOnSD8gaV8eNfK4cfnhSaKTRdRRk/FDHjgad4gOaqN0mHWCHhgXUdpMIvV9GkLzhI4oPm3EJ30Fgfk5IFSrDdigGdHalbFSKkhKvCMw0aEQkt1cqwLMUagGZGyFXRt8iIiPJhF0NqJmpvhyxujkDjMRdJrzIHGlCpFKagH26VxMwvN3TBeBWdGoCDs9YcnK/RnbpIQhsMQpqEbpCw/ddIPKF6ojrZnpC7ZaCtoVU3AjRvLxoe9Q3HdnLYdldsG1+tATqdzS8s5ReWC67a1KzWMrWWORzTayz33z398S2FxjZRuqM9u9EYoEqtrTbKIhLikpCRkASY4FjsYI+GTdbrrfGAcUr1jrCBayWv1yuxDgvxPxfKd/rEtz/xgy8PXh1e/KhMK8emEs2ckOrt1jaV944enc88/HSQQqgbIf2l62/+E3SpH3TecY266AzgrK3zF2vJzMN1zX1+9vz73fsFZV8+ttdjnFIOE7H+m+y7TRy+BzSr9bZUjC1nuZDLuVtZQOfW1qyaUbbWvU1ro2RhTTGcvJW1DXW7fsXEdWFix1lyMQh8fMy7Lia8gXekaP0Bc1k7wVm0MeNYPSNguNIOSZPwODGawRvYf/Gycmn354SK4CUiFFfeXtC9j8RQQ/sNqy/MS6kDAAA=">
+<input type="hidden" name="If_25" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAHVTPW8TQRDdOIkEOImSkA4hrUSFlPvwOYntUCW+SNjY5iuiSBNtzpvzkvPusTt2gmShUABFilAAoqCgoEzHP6CGEiokEKINLRIfErtnR7EJXLX75s28eTN7B4doVElkh6JtcxbYIY3tbbqhGFCbcmBw164QoAqWAmBtukp5nUr17Nfi/sfn+UYKTVRQOoiEYjz0NQ/QdOU2aRMnIjx0boLU+KUKGgsEB0kCMJw76B4aSjApWagLtpoK0Nm+vGUhIkq4TjxTpzGR0NSt9NJSrA5oso9cEYlEWsSU97roUdNxayNiqtEHDSsuBrVKHGhIpa4wDom5ZaJYUKqbhOEKOtUFu3dTs3u/QTdrYhBaZRDRQegWiVp/jcQXuidqnG0LuVUC2uxJ7cSAZtw5y6eB5bneAnazi66Lr1UBnc7Mz+a82Uwupzc1ZWrZppbdG9M7LHffv/jxLYWG1tBo22juxEOAytWW3iiLSYSLQsZCEmCCY7GJfRo1WKezwkPGKTU7whauFv1Op8jaLMInAlp34lg3mfje18dv9y980qLlI1GJJo9JtVZzg8qHB0/Pp5983kshtBMj843WPvzD6HxidMbLWjXR7sIZ1/hfqg567q1r+svLV9/vP8pr+dKRvBnjuFFQ5jSWqI3sHwKaMvXWtY11r5BfyGfXM4DOraw4VavkXPXXnNWigw3F8nJOxrU8QA8u27gmbOxlsx4GgY+uc25hFv8n5hXm+2JuoT+WdXOY8DpmHF8h+kfQ7PxcgihWp1g7o8oE9dsDhsutiDQIx2pgoN2Xs/v6Tfni1s8RbdwfML6U+33dOO4zr0f9B6zM/A7fAwAA">
+<input type="hidden" name="If_27" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAG1Sz2sTQRSepK2oaUtbexNhwIuF7o9sbJJWENJswIQkioYeeinTzXQzdjOzzr6kEYLUix56iAeVHjx48Nib/4FnPQoeBEW8Kt4E9eBMktpEXeaw73s/vve9946+oKlIItMXbZMzz/RpaO7R7YgBNSkHBnfNMgEaQc4D1qY1yutURk9/rfXeH2YbcTRbRgkvEBHjvqviAC2Ub5M2sQLCfesWSIVfKaNpT3CQxAMdcwfdQ7E+JiXzVcFWMwJ0biRvXYiAEq4Sz9ZpSCQ0VSvDtDirA5obCS6LPkVChJQPuxiGJsLWdsCixgg0EXExzlXkQH0qVYUZ6ItbJxHzinWdMFFGpwfgwNY1B/ZNulMV41CNQUDHoQ0StP4aiStUT1Qr2xNytwi0OaTqhIAW7cuGSz3DsZ00tlNrto1vVACdSa4uZzLLmRVHbWpe1zJ1LXM4pjdY7r999uNrHMU20VRbc3bCGKBSpaU2ykIS4LyQoZAEmOBY7GCXBg3W7Ra4zzilekfYwJW82+3mWZsF+B+H4p094e1P/ODzo9e9ix8UaemYVKK5k6Bqq7lN5YOjJxcSjz8exBHqhEh/U9V3/xG60he66KSMqmgP4KSt9ecq45qH61r49PzF9/sPs4q+eEyvxzijGE5F+m+6zzbZ+wZoXtfbUjK2nNVsOpveSgI6XyhYFaNoXXc3rVrewjrEcDJW0jZSgDaumbgqTOykUg6+pAz1apLo01/CIPCx21mxMeF1HLE6xao/+seTzGYx41gdEzBcagWkQTiOxiY0OIX9l69KS7s/J5USd0xJ7qpxqCWMqFGz+w1/8bGysAMAAA==">
+<input type="hidden" name="If_29" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAG1SvW/TQBS/pq34SFu1pRtCOokJqf6IE1LTsrRxJRIlAUHF0KW6OlfnqHNn7l7SgiJUFhg6lAEQAwMDYzf+A2YYWRASCLHCwIIEDNwlrpoAnvx+fu/38Z4Pv6JxJZEdiY7NWWhHNLF36KZiQG3KgcEdu0qAKlgOgXXoGuUNKtXT34sHH575zQyaqqJsGAvFeBToPkCz1VukQ5yY8Mi5AVLjS1U0EQoOkoRgem6je2ikh0nJIk3YbilAZwbmVoSIKeF68HSDJkRCS1tJxzKsAWh6oLkqehJZkVCeukhbs0l7M2aqOQCNKi6GtcocaESlZpiEXrgVolhYbpiB0So62Qf7teHs19fpVl0MQ2sMYjoM3SRx+6+VBEJ7oibZjpDbZaCtVGo3ATTnFqyAhpbnekXs5hddF1+rATqV8+eLxXmvkNeXmjFctuGy0zW9xXLv3fOf3zJoZB2Nd4zmbjICqFJr64uyhMS4JGQiJAEmOBZbOKBxk3W7qzxinFJzI2zhWinodkusw2L8zwetO3Ws29v4/pdHbw7Of9SilSNRiaaPm+rt1iaVDw6fnMs+/rSfQWg3QeYZr7//T9CLvaBzXt6qi04fzrkm/3JtOHN6rtnPL17+uP/Q1/LlI3mzxkmtcEKZt4me2tjBd0Azhm9Dx9jwLvlF39/IATq7uurUrLJzNVh31koONi2Wt+DkXKsAaOmKjevCxrkFr4BB4LT0cr6LCW9gxRoUaz9UYcax/mOA4Uo7Jk3CsRpaQ//ee69eVy5s/xrTdoMhu8uX744anwOW9YL+AGMw5CqVAwAA">
+<input type="hidden" name="If_31" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAG1Sv28TMRR201YqpK3a0g0hWWJC6v1s0yRlanOVSJQEBBFIXSr34l5ML/bhe0mDFKGywFChMABiYGBg7MZ/wAwjYkGiQqwwggQM2MlVTQBPfp/f+773veejr2gylsgMRNvkzDcDGpn7dCdmQE3KgcFds0yAxrDuA2vTGuV1KuNnv9d6H5/nGik0W0ZpPxQx44Gn8gAtlG+TNrFCwgPrBkiFXy6jaV9wkMQHnXMH3UNjfUxKFijCVjMGdG6obkOIkBKuCs/WaUQkNFUrSVmK1QHNDSWXRV8iLSLKky6S1HTU2glZ3BiCxmMuRrWKHGhApWKYgb65DRIzv1jXBeNlNDUAB7HmHMTX6W5VjEI1BiEdhW6SsPXXSDyheqLa2b6Qe0WgzUSqEwFatFcMj/qGa7ur2F5es218rQLojOMsZeylFXdZbWpec5may0zG9A7Lg/cvfn5LobEtNNnWmp1oDFCp0lIbZREJcUHISEgCTHAsdrFHwwbrdjd5wDilekfYwJWC1+0WWJuF+J8HpTt7qtuf+OGXx297Fz8p0dKJqERzp0nVVnOHygdHTy+knxwfphDqREifyerxf4xm+kYX3WWjKtoD2LG1//XKqOdkXQufX776cf9hTskXT+T1GGeUwlSsb9N9tYned0Dzmm9b2dh287nVvLvtADq/uWlVjKJ11duyagUL6xTDzVqObWQA3bpi4qowsZvNZzEInIRONptfGg6G33KZFUx4HcesTrHqlcaYcax+EzBcaoWkQTiOR0Y0+AsHr9+ULu39mlBWvBEr686jD9rDkB01vD8yMGbksQMAAA==">
+<input type="hidden" name="If_33" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAG1Sz08TQRQeCk3EAgHkZkwm8WTC/uhCS4uJCXRJbNNWo4QDFzJsh+3IdmadeS2YNAYveuCABzUePHjwyM3/wLMevZlIDFe9mqAHZ9oSuuqc5n3z3ve97705/o7SSiI7FB2bs8AOaWzv0W3FgNqUA4NHdpUAVbASAOvQdcobVKpXv5ePvrwuNFNoqooyQSQU46Gv8wDNVh+QDnEiwkPnPkiN36yiiUBwkCQAk/MQPUYjPUxKFmrCdksBujJUtypERAnXhZcbNCYSWrqVQVmKNQBNDyVXRU8iI2LKB10MUjNxeztiqjkEjSouklplDjSkUjNMQs/cKlEsKDdMwWgVXeqD/dhw9uN7dKcuktA6g4gmoQ0Stf8aiS90T9Q42xNytwy0NZDajwHNuYuWTwPLc708dheWXRffrQEazxbn80vzucKi3tSM4bINlz0Y0ycsDz6/OfuRQiObKN0xmvvxCKBKra03ymIS4ZKQsZAEmOBY7GCfRk3W7a7xkHFKzY6whWslv9stsQ6L8D8PWnfqQrc38cPT5x+Prn/VopVzUYmmL5Lq7dY2lU+PX17LvDg5TCG0HyNz0vXT/xjN9YzOeQtWXXT6cNY1/ldqSc+Ddc1+e/vu55NnBS1fPpc3Y5zUCuPK3CZ6amNHZ4BmDN+WtrHlFQv5Yn4rC+jq2ppTs8rOHX/TWS852KRY3pKTda08oI3bNq4LG3veUg6DwOdhLpudHwrcxFsxhwlvYMUaFOteqcKMY/2bgOFKOyJNwlViQv2vcPD+Q+XG7q8x7cRPOFm5lT4xFobc6Nn9AXuRBG+wAwAA">
+<input type="hidden" name="If_35" value="T">
+<input type="hidden" name="iterRows_0" value="VZH4sIAAAAAAAAAHVSv28TMRh101aCpq3a0g0hWWIBKfczTXpXpjZXiURJQFAxdKncxLmYXuzD56RFilBZAKlDGQAxMDAwduM/YIYJsSGBEAsDrEj8kLAvVzUX4Kbz8/ve+773+egrmIw40H3W0ylp6D4O9V28HRGBdUwFEbf1KhI4EqsNQXp4A9Mm5tGTXyuH75867QyYrYJsI2ARob4neQIsVG+iHjICRH3juuASv1QF0w1GBUcNoTi3wB0wFmOcE18KdjuRAGeG6tYYCzCisnCqiUPERUe2kpRlSFOAuSFylcUWWRZimnSRULNhdzsgUXsIGo8oS3uVqcA+5lJhRsTDraGINMpNVTBeBacG4OCsNAfna7hVZ2log4gAp6EbKOiOROIx2RNWk+0yvlMWuJNY7YUCLJpLmocbmm3aRWjmV0wTXq0JcNpayhXsnFV05KbmlZautPQkpjeQ77979uNbBoxtgsme8twLxwSo1LpyoyREASwxHjKOBGEUshb0cNAm/f469QnFWO0IarBW8vr9EumRAP51IX1nT3zjxA8+P3x9eP6DNK0cm3Iwd0KqdzvbmN87enwu++jjQQaAvRCob7L+5R+DFuJBF+28Vme9AWyZav7VWnrmZF0Ln56/+H73viPty8f2KsYZ6TAVqb/p2G3i8LcA80pvS46xZbtO0XW3LAHOrq8bNa1sXPE2jY2SARVFs5cNy9SWBXh7WYd1pkPLdW3DgoLBBLDtgglbnHXg/xiWm7dzQ5QYSN8Xc2kJp7A0THCW8yP3rjPahGPYENEmjEgTQxkMjuDomVAon7IgsNINUBvRKLWewTvcf/mqcnHn54SM0UvFuFq88EDlNxSlXNwfSzDbBC0EAAA=">
+<input type="hidden" name="If_37" value="T">
+<input type="hidden" name="If_39" value="F">
+<input type="hidden" name="If_41" value="F">
+<input type="hidden" name="If_43" value="T">
+<input type="hidden" name="If_45" value="T">
+<input type="hidden" name="If_47" value="F">
+</div><table width="100%" cellspacing="0" cellpadding="0" border="0">
+									<form method="post" action="/eprocure/app" id="LatestActiveTenders"></form>
+
+									
+									<tbody><tr>
+										<td>
+											<!-- interface_elements -->
+												<span id="If_0_21">	
+													</span><table width="92%" border="0" align="center" cellpadding="0" cellspacing="0">
+													<tbody><tr>
+														<td>&nbsp;</td>
+													</tr>
+													<tr>
+														<td valign="left">
+															<table width="100%" cellpadding="0" cellspacing="0">
+																<tbody><tr>
+																	<td valign="bottom" class="pageheader" align="left">Active Tenders</td>
+																	<td align="right" width="80"><a id="PageLink_13" title="Back" class="customButton_link" value="Back" href="/eprocure/app?page=Home&amp;service=page">Back</a></td>
+																</tr>
+															</tbody></table>
+														</td>
+													</tr>
+													<tr>																									
+														<td>&nbsp;</td>
+													</tr>
+													<tr>
+														<td>&nbsp;</td>
+													</tr>
+													
+													<tr>
+														<td>
+															<table width="100%" cellspacing="0" cellpadding="0" class="list_table">
+																<tbody><tr class="list_header">
+																	<td colspan="4" class="list_header">Search</td>
+																</tr>		
+																<tr>
+																	<td class="td_caption" width="25%" align="right">Tender ID </td>
+																	<td class="td_element" width="75%">
+																		<input type="text" name="TenderId" value="" id="TenderId" style="width:150px;" autocomplete="off" maxlength="30">
+																	</td>
+																</tr>	
+																<tr>
+																	<td class="td_caption" valign="top" align="right" width="25%">Tender Title </td>
+																	<td class="td_element" width="75%">
+																		<input type="text" name="TenderTitle" value="" id="TenderTitle" style="width:150px;" autocomplete="off" maxlength="50">
+																	</td>
+																</tr>
+																
+																
+																<tr>
+																	<td class="td_caption" valign="top" align="right" width="25%">Select Sorting Option </td>
+																	<td class="td_element" width="75%">
+																		<span id="size">
+																		  <input type="radio" name="size" id="published" checked="checked" value="0" onclick="tapestry.byId('size').onChange(0);"> Published Date
+																		  <input type="radio" name="size" id="closing" value="1" onclick="tapestry.byId('size').onChange(1);"> Closing Date
+																		  <input type="radio" name="size" id="closing" value="2" onclick="tapestry.byId('size').onChange(2);"> Opening Date
+																		  <input type="radio" name="size" id="tend_Id" value="3" onclick="tapestry.byId('size').onChange(3);"> Tender ID
+																		  <!-- input type="submit" value="Order"/ -->
+																		 </span>
+																	</td>
+																</tr>
+																
+																 <tr>
+																	<td colspan="6">
+																		 <table width="100%" cellspacing="0" cellpadding="0" class="list_table">
+																			<tbody><tr>
+
+																					<td align="middle">Enter Captcha</td>
+																					<td><input type="text" name="captchaText" value="" id="captchaText" size="5" autocomplete="off" maxlength="6" style="width:200px;"></td>
+
+																				   <td>
+																						<img name="captchaImage" id="captchaImage" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM8AAAAuCAYAAACPmU14AAAC7klEQVR42u2cwXbFIAhE/f+fpouu
+2r4mCsMAyXDO270YlLkEjXGtcWb2/ZPJZIKHNmYaN5lM8ChZy2SCZ0jnlEVkgkbwSMCCRyaBNeqb
+3fzG0hfpiOBRdmbC026FRvBI/NPgSXusPRCeaWKE+4uIUUWMbfOX1nA2TIKnP7jT4EnVswF+qECr
+bMuDxxKE722HEeP0h8FNA9tlHSLQJni8cfK2YdbAl4QEc+kfBJ6NC7cAsESByIAT3BfDAy3jOgpV
+8NDhgfvToWzz+BSCZ4JIiL62Xr7vDI8Vw4Mcm49tdM7u1at9H+D5ARLh/n/APR2D7PH53bbgGQwP
+AyLi/V3wRMWMhMeeCo89GB7myg2zpGw2JlsrWB3gWdnwZASUOe+pfmnLFqtn+XWRBHpy3wz/PLEy
+NjzWCB5An/5dHNhtlwmvBf6fkTi9vjLhgT25mfBEa+Ep8HSr4avgWRx4juIFLXGfAA8r+0f8Fjz7
+8cqC51Qzt/5MgyfjkZ0h2mx4zZlo2PCsFZubgbcfhcrctCC/DZ6KFS40PMwVrS7wQK/7sLcJur9p
+EjyRzYMM4T4JHiuAB34tCp4sY8FzGsQMeKJC6gzPegE87V+SdoEnw/8h8FzueECWv1XaObp2GDzb
+n0UgRCt4BI/gAQu3YufA9LKtwk9KydcVIMaysnfB4yobV8BTFVs0PJ3L/lFzH8+TJ+v7lmp4UE9U
+RFj++ywD2ddJyRf6cVRiKXMp1Mmn+aDhscbwrFVTVqa+4PZ2iLUdpeuO5rv/s8XQec7DhicyZlDB
+sielzT6Gc/tUdf/VGJ7VPG4dRXs0P3C+sEx/2Xs4JumndDL2sGXAw16soic78M3C8GxkLa9YIQcz
+HvgThspTzr4ZnoqSETrBbGxsPyn30/Fds00n81cN/HvAkcaUWPaAEDzPgQft+JuySOgM78hcSFZY
+ApzuNxM8uXFocLKqzBOwab4LHJVigkfwPPlJI3ialpqPiYNM8Ehw/r5ojsiyL3Us1ZtRZ3+3AAAA
+AElFTkSuQmCC" class="image_style">
+																				   &nbsp; &nbsp;
+																					<button type="button" name="captcha" id="captcha" style="border:0px; background-color:transparent;"><img src="images/refresh_new.png" border="0"> Refresh</button>
+																					
+																				   </td>
+																				   </tr>																			
+																		</tbody></table>
+																	</td>
+																</tr>
+																<tr>
+																	<td colspan="2" class="notes">Provide Captcha and click on Search button to list all active tenders.</td>
+																</tr>
+																				
+															</tbody></table>
+														</td>
+													</tr>
+													<tr><td>&nbsp;</td></tr>	
+													<tr>
+														<td class="td_element" colspan="2" align="right"> 
+															<a id="clear" title="Clear" class="customButton_link" value="Clear" href="/eprocure/app?component=clear&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T">Clear</a>
+															<input type="submit" name="Submit" id="Submit" border="0" onclick="javascript:return validateFieldsIncludingRadios('LatestActiveTenders','TenderId','TenderTitle','published','closing','tend_Id','captchaText');" title="Submit" value="Search" class="customButton">
+														</td>
+													</tr>	
+													<tr>
+														<td>&nbsp;</td>
+													</tr>
+													
+													<tr>
+														<td class="list_header">The latest Tender documents issued by various Government Departments, Directorates, Organisations, Institutions and local bodies of eProcurement System for Central PSUs are listed here.</td>
+													</tr>
+													<tr>
+														<td>&nbsp;</td>
+													</tr>
+													<tr>																									
+														<td>&nbsp;</td>
+													</tr>
+														<tr>
+															<td bgcolor="#757575">
+															
+																
+
+<span>
+																				</span><span>
+																				</span><span id="If_23">
+																			   </span><span id="If_25">
+																			   </span><span id="If_27">
+																			   </span><span id="If_29">
+																			   </span><span id="If_31">
+																			   </span><span id="If_33">
+																			   </span><span id="If_35">
+																			   </span><span id="If_37">
+																			   </span><table border="0" bgcolor="#f7f7f7" cellpadding="0" width="100%" cellspacing="1" id="table" class="list_table">
+	
+																	<tbody><tr class="list_header">
+																		<td width="5%">S.No</td>
+																		<td width="15%">e-Published Date</td>
+																		<td width="15%">Bid Submission Closing Date</td>
+																		<td width="15%">Tender Opening Date</td>
+																		<td width="20%">Title and Ref.No./Tender ID</td>
+																		<td width="14%">Organisation Chain</td>
+																		<td width="16%">Tender Value in ₹</td>
+																	</tr>																												
+																	
+
+
+	<tr class="even" id="informal">
+		
+																			<td align="left">1.</td>        																													
+																			<td align="left">23-Nov-2026 11:00 AM</td>
+																			<td align="left">07-Dec-2026 03:00 PM</td>
+																			<td align="left">08-Dec-2026 03:30 PM</td>
+																			<td align="left">
+																			<a id="DirectLink" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=S3KxIgTOSz4XyFdeuYH875g%3D%3D">[AMC for Det-tronics make Fire and Gas System for 3 years at ONGC Uran Plant]</a>
+																			[UA6AS26009][2026_ONGC_298749_1]
+																			</td>
+																			<td align="left">
+																				Oil and Natural Gas Corporation Limited||URAN PLANT - ONGC||URAN-MM SECTION - ONGC
+																			</td>
+																			
+																			<td align="right">NA</td>
+																			
+ 																	
+	</tr>
+
+	<tr class="odd" id="informal_0">
+		
+																			<td align="left">2.</td>        																													
+																			<td align="left">23-Nov-2026 10:30 AM</td>
+																			<td align="left">15-Dec-2026 03:00 PM</td>
+																			<td align="left">16-Dec-2026 03:30 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_0" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=SC7JoBiUY3oMvBG6DqBYjYA%3D%3D">[NEHHDC/Admin/EOI/Kev Kol/295/7662]</a>
+																			[NEHHDC/Admin/EOI/Kev Kol/295/7662][2026_NEHHD_298744_1]
+																			</td>
+																			<td align="left">
+																				North Eastern Handicrafts and Handlooms Development Corporation Limited
+																			</td>
+																			
+																			<td align="right">NA</td>
+																			
+ 																	
+	</tr>
+
+	<tr class="even" id="informal_1">
+		
+																			<td align="left">3.</td>        																													
+																			<td align="left">23-Nov-2026 10:25 AM</td>
+																			<td align="left">21-Dec-2026 04:00 PM</td>
+																			<td align="left">22-Dec-2026 04:15 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_1" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=SbOLs6MhcjPsy50DZ6BCB3g%3D%3D">[Repairing of main Guest House at NEEPCO Colony, KHPS, Umrongso, Assam]</a>
+																			[KHPS/CnP/2026-27/537 Dt. 23.11.2026][2026_NEEPC_298656_1]
+																			</td>
+																			<td align="left">
+																				North Eastern Electric Power Corporation Limited||Kopili Hydro Electric Plant-Assam - NEEPCO||Contract and Procurement-KHEP  - NEEPCO
+																			</td>
+																			<td align="right">11,52,755</td>
+																			
+																			
+ 																	
+	</tr>
+
+	<tr class="odd" id="informal_2">
+		
+																			<td align="left">4.</td>        																													
+																			<td align="left">23-Nov-2026 10:00 AM</td>
+																			<td align="left">04-Dec-2026 03:00 PM</td>
+																			<td align="left">04-Dec-2026 03:05 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_2" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=SbvDK9g6qrPnkI3nMpIo1zA%3D%3D">[H. No. 2253 to H. No. 2733 and from H. No. 2610 to H. No. 2740 in Basti Julahan]</a>
+																			[EE/M-I/ODZ/TC/ 2026-27/10-1][2026_MCD_298663_1]
+																			</td>
+																			<td align="left">
+																				Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD
+																			</td>
+																			<td align="right">17,57,983</td>
+																			
+																			
+ 																	
+	</tr>
+
+	<tr class="even" id="informal_3">
+		
+																			<td align="left">5.</td>        																													
+																			<td align="left">23-Nov-2026 10:00 AM</td>
+																			<td align="left">04-Dec-2026 03:00 PM</td>
+																			<td align="left">04-Dec-2026 03:05 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_3" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=S1nRgPOjImlEEiiC4mhp28w%3D%3D">[H. No. 2332 to H. No. 2409, H. No. 2332 to H. No. 2295, H. No. 2309 to H. No. 2307 and in Katra 2284 and side lanes in Basti Julahan ]</a>
+																			[EE/M-I/ODZ/TC/ 2026-27/10-2][2026_MCD_298683_1]
+																			</td>
+																			<td align="left">
+																				Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD
+																			</td>
+																			<td align="right">15,72,177</td>
+																			
+																			
+ 																	
+	</tr>
+
+	<tr class="odd" id="informal_4">
+		
+																			<td align="left">6.</td>        																													
+																			<td align="left">23-Nov-2026 10:00 AM</td>
+																			<td align="left">04-Dec-2026 03:00 PM</td>
+																			<td align="left">04-Dec-2026 03:05 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_4" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=SDWfKeVX7IFAyMJLk84cevw%3D%3D">[H. No. 2332 (H. H. Traders) to H. No. 2250 and side lane H. No. 2188 in Basti Julahan ]</a>
+																			[EE/M-I/ODZ/TC/ 2026-27/10-3][2026_MCD_298686_1]
+																			</td>
+																			<td align="left">
+																				Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD
+																			</td>
+																			<td align="right">19,77,752</td>
+																			
+																			
+ 																	
+	</tr>
+
+	<tr class="even" id="informal_5">
+		
+																			<td align="left">7.</td>        																													
+																			<td align="left">23-Nov-2026 10:00 AM</td>
+																			<td align="left">04-Dec-2026 03:00 PM</td>
+																			<td align="left">04-Dec-2026 03:05 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_5" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=SDH0pWP4qTjT4uXSsPXFbUg%3D%3D">[H. No. 1724 to H. No. 2180 and side lanes in Basti Julahan ]</a>
+																			[EE/M-I/ODZ/TC/ 2026-27/10-4][2026_MCD_298688_1]
+																			</td>
+																			<td align="left">
+																				Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD
+																			</td>
+																			<td align="right">18,66,243</td>
+																			
+																			
+ 																	
+	</tr>
+
+	<tr class="odd" id="informal_6">
+		
+																			<td align="left">8.</td>        																													
+																			<td align="left">23-Nov-2026 10:00 AM</td>
+																			<td align="left">04-Dec-2026 03:00 PM</td>
+																			<td align="left">04-Dec-2026 03:05 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_6" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=SPmnVq3G1tOE0rOq6Uf7XTQ%3D%3D">[H. No. 2797 to H. No. 1779, H. No. 1779 to H. No. 1854 and side lanes in Basti Julahan ]</a>
+																			[EE/M-I/ODZ/TC/ 2026-27/10-5][2026_MCD_298692_1]
+																			</td>
+																			<td align="left">
+																				Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD
+																			</td>
+																			<td align="right">11,50,423</td>
+																			
+																			
+ 																	
+	</tr>
+
+	<tr class="even" id="informal_7">
+		
+																			<td align="left">9.</td>        																													
+																			<td align="left">23-Nov-2026 10:00 AM</td>
+																			<td align="left">04-Dec-2026 03:00 PM</td>
+																			<td align="left">04-Dec-2026 03:05 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_7" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=S9j9eihpG84CJPTv1vphfiA%3D%3D">[H. No. 2275 to H. No. 2511, H. No. 2510 to H. No. 2595 and side lanes in Basti Julahan]</a>
+																			[EE/M-I/ODZ/TC/ 2026-27/10-6][2026_MCD_298696_1]
+																			</td>
+																			<td align="left">
+																				Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD
+																			</td>
+																			<td align="right">19,67,584</td>
+																			
+																			
+ 																	
+	</tr>
+
+	<tr class="odd" id="informal_8">
+		
+																			<td align="left">10.</td>        																													
+																			<td align="left">23-Nov-2026 10:00 AM</td>
+																			<td align="left">04-Dec-2026 03:00 PM</td>
+																			<td align="left">04-Dec-2026 03:05 PM</td>
+																			<td align="left">
+																			<a id="DirectLink_8" title="View Tender Information" href="/eprocure/app?component=%24DirectLink&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T&amp;sp=S3LdNqGaFKYLR43%2FxQ4t5wg%3D%3D">[H. No. 1992/1 to H. No. 2250 from H. No. 1992/1 to H. No. 1932, from H. No 1932 to H. No. 1936, from H. No. 1854 to H. No. 1873 from H. No. 1898/1 to H. No. 2258/2 and side lanes  and side lanes in Basti Julahan]</a>
+																			[EE/M-I/ODZ/TC/ 2026-27/10-7][2026_MCD_298699_1]
+																			</td>
+																			<td align="left">
+																				Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD
+																			</td>
+																			<td align="right">14,52,168</td>
+																			
+																			
+ 																	
+	</tr>
+
+
+
+														<!-- <tr>
+															<td class="list_footer" colspan="8" align="left">&nbsp;
+																<span jwcid="@If" condition="ognl:pages" >
+																	<span jwcid="@Contrib:TablePages"/>
+																</span>
+															</td>
+														</tr> -->
+														
+														<!-- code for offset in list - start -->
+															<tr>
+																<td class="list_footer" align="left" colspan="4">&nbsp;
+																	
+																	
+																	<span id="If_43">
+																		<a id="loadNext" title="Load Next" href="/eprocure/app?component=loadNext&amp;page=FrontEndLatestActiveTenders&amp;service=direct&amp;session=T"><b>Next<b></b> &gt;</b></a><b>
+																	</b></span><b>
+																</b></td>
+																<td class="list_footer" align="right" colspan="3">
+																	<span id="If_45">
+																		<b>Total records: 1924&nbsp;</b>
+																	</span>
+																</td>
+															</tr>
+														<!-- code for offset in list - end -->
+					
+														
+																
+</tbody></table>
+
+
+															</td>
+														</tr>
+													
+													
+													
+													<tr>
+														<td>&nbsp;</td>
+													</tr>
+											  </tbody></table>
+											  <!-- END: interface_elements -->
+										</td>
+									</tr>
+									
+								</tbody></table>
+							</td>
+						</tr>								
+					</tbody></table>
+					<!-- End : Content Area -->
+			</td>
+		</tr>
+	</tbody></table>
+
+							<!-- Page content ends here -->	
+							</td>				
+						</tr>
+					</tbody></table>
+				</td>
+			</tr>
+			<tr>
+				<td valign="bottom" height="40">
+					<table width="100%" cellspacing="0" cellpadding="0">
+	 <tbody><tr style="background-color:#E8E8E8;"> 
+	 <td height="25" class="text2" align="center"><b>Visitor No:10763789</b></td>
+		
+	  </tr>
+	 <tr style="background-color:#E8E8E8;"> 
+	
+		<td height="25" class="text2" align="center">Contents owned and maintained by concerned Departments in coordination with Finance Department and Information Technology Department, Government of India		  
+		 </td>
+	  </tr>
+	  <tr valign="top" class="secondaryBg"> 
+		<td>
+			<table width="100%" height="22" border="0" cellpadding="1" cellspacing="1">
+
+				
+				<tbody><tr class="footer">
+					<td width="40%" valign="top" align="left">Designed, Developed and Hosted by<br>  <a href="http://www.nic.in" target="_blank" rel="noopener noreferrer" class="footerlink">National Informatics Centre</a></td>
+					<td width="40%" align="left">
+						 Version : 1.09.24 17-Jul-2026<br>
+						(c) 2017 Tenders NIC, All rights reserved.<br>Site best viewed with a screen resolution 1920 x 1080.</td>					
+					<td width="20%" valign="top" align="right"><a id="PageLink_14" class="footerlink" href="/eprocure/app?page=Disclaimer&amp;service=page">Portal policies</a></td>
+				</tr>
+			</tbody></table>
+		</td>
+	  </tr>
+</tbody></table>
+				</td>
+			</tr>
+			<tr>
+			    <td>
+			        <form method="post" action="/eprocure/app" id="WebBorder_0">
+<div style="display:none;" id="WebBorder_0hidden"><input type="hidden" name="formids" value="domainUrl">
+<input type="hidden" name="seedids" value="ZH4sIAAAAAAAAAF2Rz04CMRDGCYkn41v02ANdRXaPEMVsshIDm3gkZXeQhm67aQcQnslX8x2cbhGJl/Y3/dpv/vTru3dz6vX6d/1b7sHtVQVswFv5EbbKNq01YLBjg1IZcMQevFfWBGppeYfVxLqaJMFzQy7I0owvNqA1qWNzZEM+sfUxXi1tO5EmGmlltoLUfM0eUj61jiUjCpYDliT8WXtgSXq2XAomhr+cBN7YBgoyIJ83qjfg8vE6GMWEM4uxq4uQRqGANb6C2VH0AlSQqv7ZhSxXCpV1z+dgqNOuHcELieBxXKHaQ9kJnp6j3YJZQOUgDC6e5/UFS4U6lOPVqRuybLHayBI+8S/Km/MPxDCQBhlGttitGhVuolyRjeDYmRbK49we6FwhOCLPhODKrK1rpGYZPzjZtlATPSkHFXb9ZVxbWc9iaprI1FoMH/MDzZogthYCAAA=">
+<input type="hidden" name="component" value="$WebBorder.WebBorder">
+<input type="hidden" name="page" value="FrontEndLatestActiveTenders">
+<input type="hidden" name="service" value="direct">
+<input type="hidden" name="session" value="T">
+<input type="hidden" name="submitmode" value="">
+<input type="hidden" name="submitname" value="">
+<input type="hidden" name="domainUrl" id="domainUrl" value="Shttps://etenders.gov.in/eprocure/app">
+</div>
+				       
+				   </form>
+			    </td>
+			</tr>
+		</tbody></table>
+	</div>
+<script type="text/javascript"><!--
+tapestry.addOnLoad(function(e) {
+dojo.require("tapestry.form");tapestry.form.registerForm("LatestActiveTenders");
+var radioGroup_size = tapestry.byId("size");
+
+    if ( ! radioGroup_size.onChange )
+    {
+        radioGroup_size.onChange = function( value ) {/* do nothing */ };
+    }
+
+tapestry.cleanConnect("captcha", "onclick", "formEvent1787032525");
+                tapestry.formEvent1787032525=function(e){
+                    var content={beventname:"onclick", bcomponentidpath:"FrontEndLatestActiveTenders/captcha", bcomponentid:"captcha"};
+                    tapestry.event.buildEventProperties(e, content, arguments);
+                    if (!content["beventtarget.id"]){
+                    	content["beventtarget.id"]="captcha";
+                    }
+                    
+                   var validateState=tapestry.form.forms["LatestActiveTenders"].validateForm;
+                   var validateForm=false;
+                   tapestry.form.setFormValidating("LatestActiveTenders", validateForm);
+                   
+                    
+                    tapestry.form.submitAsync("LatestActiveTenders", content);
+                    
+                    
+                    
+                    tapestry.form.setFormValidating("LatestActiveTenders", validateState);
+                    
+                };
+                tapestry.connect("captcha", "onclick", "formEvent1787032525");
+tapestry.form.registerForm("WebBorder_0");
+
+tapestry.form.focusField('TenderId');});
+// --></script>
+
+
+<script type="text/javascript" src="includes/CsrfdeleteBlock.js"></script>
+	<script language="javascript">
+
+		// Script to view document in popup
+
+		function popup(mylink, windowname)
+			{
+				if (! window.focus)return true;
+				var href;
+			if (typeof(mylink) == 'string')
+   				href=mylink;
+			else
+  				 href=mylink.href;
+				window.open(href, "Popup", 'location=no,scrollbars=1,toolbar=no,left=350,top=50,height=400,width=800,directories=no, menubar=no, resizable=1');
+					return false;   
+			}
+		
+
+	</script>
+</body></html>

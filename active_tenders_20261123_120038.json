@@ -1,0 +1,1001 @@
+[
+    {
+        "S.No": "1",
+        "Published Date": "23-Nov-2026 11:00 AM",
+        "Closing Date": "07-Dec-2026 03:00 PM",
+        "Opening Date": "08-Dec-2026 03:30 PM",
+        "Title": "[AMC for Det-tronics make Fire and Gas System for 3 years at ONGC Uran Plant]",
+        "Ref No": "UA6AS26009",
+        "Tender ID": "2026_ONGC_298749_1",
+        "Organisation Chain": "Oil and Natural Gas Corporation Limited||URAN PLANT - ONGC||URAN-MM SECTION - ONGC",
+        "Tender Value (INR)": "NA",
+        "Link": "https://etenders.gov.in/eprocure/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&session=T&sp=S3KxIgTOSz4XyFdeuYH875g%3D%3D",
+        "basic_details": {
+            "Organisation Chain": "Oil and Natural Gas Corporation Limited||URAN PLANT - ONGC||URAN-MM SECTION - ONGC",
+            "Tender Reference Number": "UA6AS26009",
+            "Tender ID": "2026_ONGC_298749_1",
+            "Withdrawal Allowed": "Yes",
+            "Tender Type": "Single",
+            "Form Of Contract": "Item Rate",
+            "Tender Category": "Services",
+            "No. of Covers": "1",
+            "General Technical Evaluation Allowed": "No",
+            "ItemWise Technical Evaluation Allowed": "No",
+            "Payment Mode": "Not Applicable",
+            "Is Multi Currency Allowed For BOQ": "No",
+            "Is Multi Currency Allowed For Fee": "No",
+            "Allow Two Stage Bidding": "No"
+        },
+        "payment_instruments": [],
+        "covers": [
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Tender Document Annexure I and II",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Annx III Scope of Work",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Annx III Special conditions of contract",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "HSE Guidelines",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Annx IV Price Schedule",
+                "Document Type": ".xls"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Appendices and Undertakings",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Integrity Pact",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Power of Attorney",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "GST and other company certificates",
+                "Document Type": ".pdf"
+            }
+        ],
+        "tender_fee_details": {
+            "Tender Fee in ₹": "0.00",
+            "Fee Payable To": "Nil",
+            "Fee Payable At": "Nil",
+            "Tender Fee Exemption Allowed": "No"
+        },
+        "emd_fee_details": {
+            "EMD Amount in ₹": "0.00",
+            "EMD Exemption Allowed": "No",
+            "EMD Fee Type": "fixed",
+            "EMD Percentage": "NA",
+            "EMD Payable To": "Nil",
+            "EMD Payable At": "Nil"
+        },
+        "work_item_details": {
+            "Title": "AMC for Det-tronics make Fire and Gas System for 3 years at ONGC Uran Plant",
+            "Work Description": "AMC for Det-tronics make Fire and Gas System for 3 years at ONGC Uran Plant",
+            "NDA/Pre Qualification": "Please refer Tender documents.",
+            "Independent External Monitor/Remarks": "NA",
+            "Tender Value in ₹": "NA",
+            "Product Category": "AMC/ Maintenance Contracts",
+            "Sub category": "NA",
+            "Contract Type": "Tender",
+            "Bid Validity(Days)": "90",
+            "Period Of Work(Days)": "NA",
+            "Location": "ONGC URAN PLANT, URAN, RAIGAD DIST., MAHARASHTRA",
+            "Pincode": "400702",
+            "Pre Bid Meeting Place": "NA",
+            "Pre Bid Meeting Address": "NA",
+            "Pre Bid Meeting Date": "NA",
+            "Bid Opening Place": "SCM SECTION, ONGC URAN PLANT, URAN",
+            "Should Allow NDA Tender": "No",
+            "Allow Preferential Bidder": "No",
+            "Tenderer Class": "Class A"
+        },
+        "critical_dates": {
+            "Published Date": "23-Nov-2026 11:00 AM",
+            "Bid Opening Date": "08-Dec-2026 03:30 PM",
+            "Document Download / Sale Start Date": "23-Nov-2026 11:00 AM",
+            "Document Download / Sale End Date": "07-Dec-2026 03:00 PM",
+            "Clarification Start Date": "NA",
+            "Clarification End Date": "NA",
+            "Bid Submission Start Date": "23-Nov-2026 11:00 AM",
+            "Bid Submission End Date": "07-Dec-2026 03:00 PM"
+        },
+        "nit_documents": [
+            {
+                "S.No": "1",
+                "Document Name": "Tendernotice_1.pdf",
+                "Description": "NIT",
+                "Size (KB)": "169.10",
+                "URL": "https://etenders.gov.in/eprocure/app?component=docDownoad&page=FrontEndTenderDetails&service=direct&session=T"
+            }
+        ],
+        "work_item_documents": [
+            {
+                "S.No": "1",
+                "Document Type": "Tender Documents",
+                "Document Name": "Undertakings.pdf",
+                "Description": "Undertakings",
+                "Size (KB)": "238.92"
+            },
+            {
+                "S.No": "2",
+                "Document Type": "Tender Documents",
+                "Document Name": "Tenderdoc.pdf",
+                "Description": "Annx I and II Tender Document",
+                "Size (KB)": "572.82"
+            },
+            {
+                "S.No": "3",
+                "Document Type": "Tender Documents",
+                "Document Name": "IP.pdf",
+                "Description": "Integrity Pact",
+                "Size (KB)": "258.13"
+            },
+            {
+                "S.No": "4",
+                "Document Type": "Tender Documents",
+                "Document Name": "GUIDELINES.pdf",
+                "Description": "HSE guidelines",
+                "Size (KB)": "6275.65"
+            },
+            {
+                "S.No": "5",
+                "Document Type": "Tender Documents",
+                "Document Name": "SCC.pdf",
+                "Description": "Annx III Special Conditions of Contract",
+                "Size (KB)": "110.56"
+            },
+            {
+                "S.No": "6",
+                "Document Type": "Tender Documents",
+                "Document Name": "SOW.pdf",
+                "Description": "Annx III Scope of Work",
+                "Size (KB)": "225.77"
+            },
+            {
+                "S.No": "7",
+                "Document Type": "Additional Documents",
+                "Document Name": "SOR.xls",
+                "Description": "Annx IV Price Schedule/ SOR",
+                "Size (KB)": "47.50"
+            }
+        ],
+        "zip_download_url": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_8&page=FrontEndTenderDetails&service=direct&session=T",
+        "tender_inviting_authority": {
+            "Name": "ADITYA SHUBHANAYAN, EE (SCM)",
+            "Address": "SCM SECTION, ONGC URAN PLANT, URAN, RAIGAD DIST. 400702"
+        },
+        "corrigenda": [],
+        "download_directory": "C:\\Users\\user\\Desktop\\Work\\Tender\\downloads\\2026_ONGC_298749_1",
+        "downloaded_files": []
+    },
+    {
+        "S.No": "2",
+        "Published Date": "23-Nov-2026 10:30 AM",
+        "Closing Date": "15-Dec-2026 03:00 PM",
+        "Opening Date": "16-Dec-2026 03:30 PM",
+        "Title": "[NEHHDC/Admin/EOI/Kev Kol/295/7662]",
+        "Ref No": "NEHHDC/Admin/EOI/Kev Kol/295/7662",
+        "Tender ID": "2026_NEHHD_298744_1",
+        "Organisation Chain": "North Eastern Handicrafts and Handlooms Development Corporation Limited",
+        "Tender Value (INR)": "NA",
+        "Link": "https://etenders.gov.in/eprocure/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&session=T&sp=SC7JoBiUY3oMvBG6DqBYjYA%3D%3D",
+        "basic_details": {
+            "Organisation Chain": "North Eastern Handicrafts and Handlooms Development Corporation Limited",
+            "Tender Reference Number": "NEHHDC/Admin/EOI/Kev Kol/295/7662",
+            "Tender ID": "2026_NEHHD_298744_1",
+            "Withdrawal Allowed": "Yes",
+            "Tender Type": "Open Tender",
+            "Form Of Contract": "EOI",
+            "Tender Category": "Services",
+            "No. of Covers": "2",
+            "General Technical Evaluation Allowed": "No",
+            "ItemWise Technical Evaluation Allowed": "No",
+            "Payment Mode": "Offline",
+            "Is Multi Currency Allowed For BOQ": "No",
+            "Is Multi Currency Allowed For Fee": "No",
+            "Allow Two Stage Bidding": "No"
+        },
+        "payment_instruments": [
+            {
+                "S.No": "1",
+                "Instrument Type": "NEFT"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "R-T-G-S"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/PreQual/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "NEFT"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "R-T-G-S"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/PreQual/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "NEFT"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "R-T-G-S"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/PreQual/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "NEFT"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "R-T-G-S"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/PreQual/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "NEFT"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "R-T-G-S"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/PreQual/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "NEFT"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "R-T-G-S"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/PreQual/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "NEFT"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "R-T-G-S"
+            }
+        ],
+        "covers": [
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical",
+                "Description": "Tender Document Kevedia",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "2",
+                "Cover Type": "Finance",
+                "Description": "BOQ KEVEDIA",
+                "Document Type": ".xls"
+            }
+        ],
+        "tender_fee_details": {
+            "Tender Fee in ₹": "5,900",
+            "Fee Payable To": "NEHHDC Ltd",
+            "Fee Payable At": "Guwahati Assam",
+            "Tender Fee Exemption Allowed": "Yes"
+        },
+        "emd_fee_details": {
+            "EMD Amount in ₹": "1,14,000",
+            "EMD Exemption Allowed": "Yes",
+            "EMD Fee Type": "fixed",
+            "EMD Percentage": "NA",
+            "EMD Payable To": "NEHHDC Ltd",
+            "EMD Payable At": "Guwahati Assam"
+        },
+        "work_item_details": {
+            "Title": "NEHHDC/Admin/EOI/Kev Kol/295/7662",
+            "Work Description": "EXPRESSION OF INTEREST FOR SELECTION OF PARTNER FOR SALES OPERATION MANAGEMENT AND PROMOTION OF PURBASHREE RETAIL SHOWROOM AT KEVADIA GUJARAT FOR NORTH EAST INDIA HANDLOOM AND HANDICRAFT PRODUCTS UNDER PUBLIC-PRIVATE PARTNERSHIP",
+            "NDA/Pre Qualification": "Please refer Tender Documents.",
+            "Independent External Monitor/Remarks": "NA",
+            "Tender Value in ₹": "NA",
+            "Product Category": "Handicrafts",
+            "Sub category": "HANDLOOMS AND HANDICRAFTS",
+            "Contract Type": "Tender",
+            "Bid Validity(Days)": "180",
+            "Period Of Work(Days)": "730",
+            "Location": "Ground Floor Shop No 2, Ekta Mall, Kevedia Gujurat",
+            "Pincode": "393151",
+            "Pre Bid Meeting Place": "NA",
+            "Pre Bid Meeting Address": "NA",
+            "Pre Bid Meeting Date": "NA",
+            "Bid Opening Place": "NEHHDC Garchuk Guwahati VC Mode",
+            "Should Allow NDA Tender": "No",
+            "Allow Preferential Bidder": "No",
+            "Allow FTA Bidder": "No",
+            "Tenderer Class": "Class C"
+        },
+        "critical_dates": {
+            "Published Date": "23-Nov-2026 10:30 AM",
+            "Bid Opening Date": "16-Dec-2026 03:30 PM",
+            "Document Download / Sale Start Date": "23-Nov-2026 10:30 AM",
+            "Document Download / Sale End Date": "15-Dec-2026 03:00 PM",
+            "Clarification Start Date": "23-Nov-2026 10:30 AM",
+            "Clarification End Date": "30-Nov-2026 03:00 PM",
+            "Bid Submission Start Date": "23-Nov-2026 10:30 AM",
+            "Bid Submission End Date": "15-Dec-2026 03:00 PM"
+        },
+        "nit_documents": [
+            {
+                "S.No": "1",
+                "Document Name": "Tendernotice_1.pdf",
+                "Description": "EOI FOR SELECTION OF PARTNER FOR SALES OPERATION MANAGEMENT AND PROMOTION OF PURBASHREE RETAIL SHOWROOM AT KEVADIA GUJARAT FOR NORTH EAST INDIA HANDLOOM AND HANDICRAFT PRODUCTS UNDER PUBLIC-PRIVATE PARTNERSHIP",
+                "Size (KB)": "427.93",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=SuZKWcB5QofosqRSSl8aBneKw5o7BkotGMrIFrr7FdI8%3D"
+            }
+        ],
+        "work_item_documents": [
+            {
+                "S.No": "1",
+                "Document Type": "Tender Documents",
+                "Document Name": "EOIKEVEDIA.pdf",
+                "Description": "EXPRESSION OF INTEREST FOR SELECTION OF PARTNER FOR SALES OPERATION MANAGEMENT AND PROMOTION OF PURBASHREE RETAIL SHOWROOM AT KEVADIA, GUJARAT FOR NORTH EAST INDIA HANDLOOM AND HANDICRAFT PRODUCTS UNDER PUBLIC-PRIVATE PARTNERSHIP",
+                "Size (KB)": "862.10"
+            },
+            {
+                "S.No": "2",
+                "Document Type": "BOQ",
+                "Document Name": "BOQ_347933.xls",
+                "Description": "Percentage BOQ KEVEDIA",
+                "Size (KB)": "270.00"
+            }
+        ],
+        "zip_download_url": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_7&page=FrontEndTenderDetails&service=direct&session=T&sp=SAaGIbyk%2BYUAl%2FxR7c4K8ftp%2BTEOWDT5DObUOpioZ8cI%3D",
+        "tender_inviting_authority": {
+            "Name": "MD NEHHDC Ltd.",
+            "Address": "NEHHDC Ltd, Garchuk, Guwahati, Assam"
+        },
+        "corrigenda": [],
+        "download_directory": "C:\\Users\\user\\Desktop\\Work\\Tender\\downloads\\2026_NEHHD_298744_1",
+        "downloaded_files": []
+    },
+    {
+        "S.No": "3",
+        "Published Date": "23-Nov-2026 10:25 AM",
+        "Closing Date": "21-Dec-2026 04:00 PM",
+        "Opening Date": "22-Dec-2026 04:15 PM",
+        "Title": "[Repairing of main Guest House at NEEPCO Colony, KHPS, Umrongso, Assam]",
+        "Ref No": "KHPS/CnP/2026-27/537 Dt. 23.11.2026",
+        "Tender ID": "2026_NEEPC_298656_1",
+        "Organisation Chain": "North Eastern Electric Power Corporation Limited||Kopili Hydro Electric Plant-Assam - NEEPCO||Contract and Procurement-KHEP  - NEEPCO",
+        "Tender Value (INR)": "11,52,755",
+        "Link": "https://etenders.gov.in/eprocure/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&session=T&sp=SbOLs6MhcjPsy50DZ6BCB3g%3D%3D",
+        "basic_details": {
+            "Organisation Chain": "North Eastern Electric Power Corporation Limited||Kopili Hydro Electric Plant-Assam - NEEPCO||Contract and Procurement-KHEP - NEEPCO",
+            "Tender Reference Number": "KHPS/CnP/2026-27/537 Dt. 23.11.2026",
+            "Tender ID": "2026_NEEPC_298656_1",
+            "Withdrawal Allowed": "Yes",
+            "Tender Type": "Open Tender",
+            "Form Of Contract": "Works",
+            "Tender Category": "Works",
+            "No. of Covers": "2",
+            "General Technical Evaluation Allowed": "No",
+            "ItemWise Technical Evaluation Allowed": "No",
+            "Payment Mode": "Offline",
+            "Is Multi Currency Allowed For BOQ": "No",
+            "Is Multi Currency Allowed For Fee": "No",
+            "Allow Two Stage Bidding": "No"
+        },
+        "payment_instruments": [
+            {
+                "S.No": "1",
+                "Instrument Type": "Others"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Others"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Others"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Others"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Others"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tendernotice_1.pdf"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Tender Documents"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "BOQ"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Others"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Fee/Technical"
+            },
+            {
+                "S.No": "2",
+                "Instrument Type": "Finance"
+            },
+            {
+                "S.No": "1",
+                "Instrument Type": "Others"
+            }
+        ],
+        "covers": [
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/Technical",
+                "Description": "TECHNICAL BID",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "2",
+                "Cover Type": "Finance",
+                "Description": "PRICE BID",
+                "Document Type": ".xls"
+            }
+        ],
+        "tender_fee_details": {
+            "Tender Fee in ₹": "1,180",
+            "Fee Payable To": "As per bid document",
+            "Fee Payable At": "As per bid document",
+            "Tender Fee Exemption Allowed": "No"
+        },
+        "emd_fee_details": {
+            "EMD Amount in ₹": "23,000",
+            "EMD Exemption Allowed": "No",
+            "EMD Fee Type": "fixed",
+            "EMD Percentage": "NA",
+            "EMD Payable To": "As per bid document",
+            "EMD Payable At": "As per bid document"
+        },
+        "work_item_details": {
+            "Title": "Repairing of main Guest House at NEEPCO Colony, KHPS, Umrongso, Assam",
+            "Work Description": "Repairing of main Guest House at NEEPCO Colony, KHPS, Umrongso, Assam",
+            "NDA/Pre Qualification": "Please refer Tender documents.",
+            "Independent External Monitor/Remarks": "NA",
+            "Tender Value in ₹": "11,52,755",
+            "Product Category": "Civil Works",
+            "Sub category": "NA",
+            "Contract Type": "Tender",
+            "Bid Validity(Days)": "90",
+            "Period Of Work(Days)": "60",
+            "Location": "Umrangso Assam",
+            "Pincode": "788931",
+            "Pre Bid Meeting Place": "NA",
+            "Pre Bid Meeting Address": "NA",
+            "Pre Bid Meeting Date": "NA",
+            "Bid Opening Place": "Umrangso Assam",
+            "Should Allow NDA Tender": "No",
+            "Allow Preferential Bidder": "No",
+            "Tenderer Class": "Not Applicable"
+        },
+        "critical_dates": {
+            "Published Date": "23-Nov-2026 10:25 AM",
+            "Bid Opening Date": "22-Dec-2026 04:15 PM",
+            "Document Download / Sale Start Date": "23-Nov-2026 10:25 AM",
+            "Document Download / Sale End Date": "21-Dec-2026 04:00 PM",
+            "Clarification Start Date": "NA",
+            "Clarification End Date": "NA",
+            "Bid Submission Start Date": "23-Nov-2026 10:25 AM",
+            "Bid Submission End Date": "21-Dec-2026 04:00 PM"
+        },
+        "nit_documents": [
+            {
+                "S.No": "1",
+                "Document Name": "Tendernotice_1.pdf",
+                "Description": "NOTICE INVITING TENDER",
+                "Size (KB)": "536.05",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=SRwpeKc2hPYcUbhTi9xUG6czJREw5MDAN0%2BKuJ4N9RL0%3D"
+            }
+        ],
+        "work_item_documents": [
+            {
+                "S.No": "1",
+                "Document Type": "Tender Documents",
+                "Document Name": "BIDDOCUMENTNIT537.pdf",
+                "Description": "BID DOCUMENT",
+                "Size (KB)": "1945.44"
+            },
+            {
+                "S.No": "2",
+                "Document Type": "BOQ",
+                "Document Name": "BOQ_347851.xls",
+                "Description": "BILL OF QUANTITY",
+                "Size (KB)": "335.00"
+            }
+        ],
+        "zip_download_url": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_7&page=FrontEndTenderDetails&service=direct&session=T&sp=Sg26PphAbKaDtTb3yrA%2BSHtp%2BTEOWDT5DObUOpioZ8cI%3D",
+        "tender_inviting_authority": {
+            "Name": "Sr. Manager(EnM) CnP KHPS",
+            "Address": "Admininstrative Building, Kopili Hydro Power Station"
+        },
+        "corrigenda": [],
+        "download_directory": "C:\\Users\\user\\Desktop\\Work\\Tender\\downloads\\2026_NEEPC_298656_1",
+        "downloaded_files": []
+    },
+    {
+        "S.No": "4",
+        "Published Date": "23-Nov-2026 10:00 AM",
+        "Closing Date": "04-Dec-2026 03:00 PM",
+        "Opening Date": "04-Dec-2026 03:05 PM",
+        "Title": "[H. No. 2253 to H. No. 2733 and from H. No. 2610 to H. No. 2740 in Basti Julahan]",
+        "Ref No": "EE/M-I/ODZ/TC/ 2026-27/10-1",
+        "Tender ID": "2026_MCD_298663_1",
+        "Organisation Chain": "Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD",
+        "Tender Value (INR)": "17,57,983",
+        "Link": "https://etenders.gov.in/eprocure/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&session=T&sp=SbvDK9g6qrPnkI3nMpIo1zA%3D%3D",
+        "basic_details": {
+            "Organisation Chain": "Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD",
+            "Tender Reference Number": "EE/M-I/ODZ/TC/ 2026-27/10-1",
+            "Tender ID": "2026_MCD_298663_1",
+            "Withdrawal Allowed": "Yes",
+            "Tender Type": "Open Tender",
+            "Form Of Contract": "Percentage",
+            "Tender Category": "Works",
+            "No. of Covers": "1",
+            "General Technical Evaluation Allowed": "No",
+            "ItemWise Technical Evaluation Allowed": "No",
+            "Payment Mode": "Online",
+            "Is Multi Currency Allowed For BOQ": "No",
+            "Is Multi Currency Allowed For Fee": "No",
+            "Allow Two Stage Bidding": "No"
+        },
+        "payment_instruments": [],
+        "covers": [
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "All contractors registered with CPWD,State PWD, Urban Local Bodies an Other Govt. Deptt and MCD Reg.",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Price Bid sheet",
+                "Document Type": ".xls"
+            }
+        ],
+        "tender_fee_details": {
+            "Tender Fee in ₹": "590",
+            "Fee Payable To": "Nil",
+            "Fee Payable At": "Nil",
+            "Tender Fee Exemption Allowed": "No"
+        },
+        "emd_fee_details": {
+            "EMD Amount in ₹": "35,160",
+            "EMD Exemption Allowed": "No",
+            "EMD Fee Type": "fixed",
+            "EMD Percentage": "NA",
+            "EMD Payable To": "Nil",
+            "EMD Payable At": "Nil"
+        },
+        "work_item_details": {
+            "Title": "H. No. 2253 to H. No. 2733 and from H. No. 2610 to H. No. 2740 in Basti Julahan",
+            "Work Description": "Imp. Dev. of Road Lane by Providing RMC from H. No. 2253 to H. No. 2733 and from H. No. 2610 to H. No. 2740 in Basti Julahan by in Ward No. 81/ODZ Quresh Nagar",
+            "NDA/Pre Qualification": "Please refer Tender documents.",
+            "Independent External Monitor/Remarks": "NA",
+            "Tender Value in ₹": "17,57,983",
+            "Product Category": "Civil Works",
+            "Sub category": "NA",
+            "Contract Type": "Tender",
+            "Bid Validity(Days)": "90",
+            "Period Of Work(Days)": "150",
+            "Location": "2ND FLOOR, Old Hindu Collage, Kashmere Gate, Delhi",
+            "Pincode": "110006",
+            "Pre Bid Meeting Place": "NA",
+            "Pre Bid Meeting Address": "NA",
+            "Pre Bid Meeting Date": "NA",
+            "Bid Opening Place": "2ND FLOOR, Old Hindu Collage, Kashmere Gate, Delhi",
+            "Should Allow NDA Tender": "No",
+            "Allow Preferential Bidder": "No",
+            "Tenderer Class": "Not Applicable"
+        },
+        "critical_dates": {
+            "Published Date": "23-Nov-2026 10:00 AM",
+            "Bid Opening Date": "04-Dec-2026 03:05 PM",
+            "Document Download / Sale Start Date": "23-Nov-2026 10:00 AM",
+            "Document Download / Sale End Date": "04-Dec-2026 03:00 PM",
+            "Clarification Start Date": "NA",
+            "Clarification End Date": "NA",
+            "Bid Submission Start Date": "23-Nov-2026 10:05 AM",
+            "Bid Submission End Date": "04-Dec-2026 03:00 PM"
+        },
+        "nit_documents": [
+            {
+                "S.No": "1",
+                "Document Name": "Tendernotice_1.pdf",
+                "Description": "Abstract",
+                "Size (KB)": "2168.21",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=SAYQ8b8EBM4FEpfjgq4u92y3tXpoaAjUe3l7Bvg59Mag%3D"
+            },
+            {
+                "S.No": "2",
+                "Document Name": "Tendernotice_2.pdf",
+                "Description": "general condition",
+                "Size (KB)": "13376.82",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=S8ezMIxl3zldUjbil2i5Gki3tXpoaAjUe3l7Bvg59Mag%3D"
+            },
+            {
+                "S.No": "3",
+                "Document Name": "Tendernotice_3.pdf",
+                "Description": "NIT",
+                "Size (KB)": "388.33",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=Sp7k73nbFg4K4XezIuRYiZy3tXpoaAjUe3l7Bvg59Mag%3D"
+            }
+        ],
+        "work_item_documents": [
+            {
+                "S.No": "1",
+                "Document Type": "BOQ",
+                "Document Name": "BOQ_347856.xls",
+                "Description": "Price bid Sheet",
+                "Size (KB)": "281.00"
+            }
+        ],
+        "zip_download_url": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_7&page=FrontEndTenderDetails&service=direct&session=T&sp=STA5M%2FymqiwpBm11AFt7keNp%2BTEOWDT5DObUOpioZ8cI%3D",
+        "tender_inviting_authority": {
+            "Name": "EE(M)-I/City-SPZ",
+            "Address": "EE(M)-I/City-SPZ, 2ND FLOOR, Old Hindu Collage, Kashmere Gate, Delhi"
+        },
+        "corrigenda": [],
+        "download_directory": "C:\\Users\\user\\Desktop\\Work\\Tender\\downloads\\2026_MCD_298663_1",
+        "downloaded_files": []
+    },
+    {
+        "S.No": "5",
+        "Published Date": "23-Nov-2026 10:00 AM",
+        "Closing Date": "04-Dec-2026 03:00 PM",
+        "Opening Date": "04-Dec-2026 03:05 PM",
+        "Title": "[H. No. 2332 to H. No. 2409, H. No. 2332 to H. No. 2295, H. No. 2309 to H. No. 2307 and in Katra 2284 and side lanes in Basti Julahan ]",
+        "Ref No": "EE/M-I/ODZ/TC/ 2026-27/10-2",
+        "Tender ID": "2026_MCD_298683_1",
+        "Organisation Chain": "Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD",
+        "Tender Value (INR)": "15,72,177",
+        "Link": "https://etenders.gov.in/eprocure/app?component=%24DirectLink&page=FrontEndLatestActiveTenders&service=direct&session=T&sp=S1nRgPOjImlEEiiC4mhp28w%3D%3D",
+        "basic_details": {
+            "Organisation Chain": "Municipal Corporation of Delhi||Engineering - MCD||Civil Engineering - MCD",
+            "Tender Reference Number": "EE/M-I/ODZ/TC/ 2026-27/10-2",
+            "Tender ID": "2026_MCD_298683_1",
+            "Withdrawal Allowed": "Yes",
+            "Tender Type": "Open Tender",
+            "Form Of Contract": "Percentage",
+            "Tender Category": "Works",
+            "No. of Covers": "1",
+            "General Technical Evaluation Allowed": "No",
+            "ItemWise Technical Evaluation Allowed": "No",
+            "Payment Mode": "Online",
+            "Is Multi Currency Allowed For BOQ": "No",
+            "Is Multi Currency Allowed For Fee": "No",
+            "Allow Two Stage Bidding": "No"
+        },
+        "payment_instruments": [],
+        "covers": [
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "All contractors registered with CPWD,State PWD, Urban Local Bodies an Other Govt. Deptt and MCD Reg.",
+                "Document Type": ".pdf"
+            },
+            {
+                "Cover No": "1",
+                "Cover Type": "Fee/PreQual/Technical/Finance",
+                "Description": "Price Bid Sheet",
+                "Document Type": ".xls"
+            }
+        ],
+        "tender_fee_details": {
+            "Tender Fee in ₹": "590",
+            "Fee Payable To": "Nil",
+            "Fee Payable At": "Nil",
+            "Tender Fee Exemption Allowed": "No"
+        },
+        "emd_fee_details": {
+            "EMD Amount in ₹": "31,444",
+            "EMD Exemption Allowed": "No",
+            "EMD Fee Type": "fixed",
+            "EMD Percentage": "NA",
+            "EMD Payable To": "Nil",
+            "EMD Payable At": "Nil"
+        },
+        "work_item_details": {
+            "Title": "H. No. 2332 to H. No. 2409, H. No. 2332 to H. No. 2295, H. No. 2309 to H. No. 2307 and in Katra 2284 and side lanes in Basti Julahan",
+            "Work Description": "Imp. Dev. of Rad Lane by Providing RMC from H. No. 2332 to H. No. 2409, H. No. 2332 to H. No. 2295, H. No. 2309 to H. No. 2307 and in Katra 2284 and side lanes in Basti Julahan by in Ward No. 81/ODZ Quresh Nagar",
+            "NDA/Pre Qualification": "Please refer Tender documents.",
+            "Independent External Monitor/Remarks": "NA",
+            "Tender Value in ₹": "15,72,177",
+            "Product Category": "Civil Works",
+            "Sub category": "NA",
+            "Contract Type": "Tender",
+            "Bid Validity(Days)": "90",
+            "Period Of Work(Days)": "150",
+            "Location": "2ND FLOOR, Old Hindu Collage, Kashmere Gate, Delhi",
+            "Pincode": "110006",
+            "Pre Bid Meeting Place": "NA",
+            "Pre Bid Meeting Address": "NA",
+            "Pre Bid Meeting Date": "NA",
+            "Bid Opening Place": "2ND FLOOR, Old Hindu Collage, Kashmere Gate, Delhi",
+            "Should Allow NDA Tender": "No",
+            "Allow Preferential Bidder": "No",
+            "Tenderer Class": "Not Applicable"
+        },
+        "critical_dates": {
+            "Published Date": "23-Nov-2026 10:00 AM",
+            "Bid Opening Date": "04-Dec-2026 03:05 PM",
+            "Document Download / Sale Start Date": "23-Nov-2026 10:00 AM",
+            "Document Download / Sale End Date": "04-Dec-2026 03:00 PM",
+            "Clarification Start Date": "NA",
+            "Clarification End Date": "NA",
+            "Bid Submission Start Date": "23-Nov-2026 10:05 AM",
+            "Bid Submission End Date": "04-Dec-2026 03:00 PM"
+        },
+        "nit_documents": [
+            {
+                "S.No": "1",
+                "Document Name": "Tendernotice_1.pdf",
+                "Description": "Abstract",
+                "Size (KB)": "2625.76",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=SW4zWjf2bY5ukO1oGJVsKXC3tXpoaAjUe3l7Bvg59Mag%3D"
+            },
+            {
+                "S.No": "2",
+                "Document Name": "Tendernotice_2.pdf",
+                "Description": "general condition",
+                "Size (KB)": "13376.82",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=SeWXwwOkFVSbP6Fpxp2O5US3tXpoaAjUe3l7Bvg59Mag%3D"
+            },
+            {
+                "S.No": "3",
+                "Document Name": "Tendernotice_3.pdf",
+                "Description": "NIT",
+                "Size (KB)": "388.33",
+                "URL": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_0&page=FrontEndTenderDetails&service=direct&session=T&sp=S%2B9VL9VCWmSFW7XU13V9O2C3tXpoaAjUe3l7Bvg59Mag%3D"
+            }
+        ],
+        "work_item_documents": [
+            {
+                "S.No": "1",
+                "Document Type": "BOQ",
+                "Document Name": "BOQ_347862.xls",
+                "Description": "Price Bid Sheet",
+                "Size (KB)": "281.00"
+            }
+        ],
+        "zip_download_url": "https://etenders.gov.in/eprocure/app?component=%24DirectLink_7&page=FrontEndTenderDetails&service=direct&session=T&sp=Scm3urExL36lsbKGnKUTAC9p%2BTEOWDT5DObUOpioZ8cI%3D",
+        "tender_inviting_authority": {
+            "Name": "EE(M)-I/City-SPZ",
+            "Address": "EE(M)-I/City-SPZ, 2ND FLOOR, Old Hindu Collage, Kashmere Gate, Delhi"
+        },
+        "corrigenda": [],
+        "download_directory": "C:\\Users\\user\\Desktop\\Work\\Tender\\downloads\\2026_MCD_298683_1",
+        "downloaded_files": []
+    }
+]

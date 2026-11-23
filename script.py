@@ -4,6 +4,9 @@ import re
 import urllib.parse
 from bs4 import BeautifulSoup
 
+# Re-export detail parser and flattening utilities
+from detail_parser import clean_text, flatten_tender_dict, parse_tender_detail_page
+
 
 def parse_tenders_from_html(html_content, base_url="https://etenders.gov.in/eprocure/app"):
     """
@@ -100,13 +103,26 @@ def parse_tenders_file(html_file="tenders.html", output_csv="extracted_tenders.c
 
 
 # Re-export scrape_tenders and search_tender_by_id
-def scrape_tenders(limit=None, max_pages=None):
+def scrape_tenders(limit=None, max_pages=None, extract_deep=True, download_docs=False, log_callback=None):
     from scraper import scrape_tenders as _scrape
-    return _scrape(limit=limit, max_pages=max_pages)
+    return _scrape(
+        limit=limit,
+        max_pages=max_pages,
+        extract_deep=extract_deep,
+        download_docs=download_docs,
+        log_callback=log_callback
+    )
 
-def search_tender_by_id(tender_id, headless=True, launch_system_browser=False, log_callback=None):
+
+def search_tender_by_id(tender_id, headless=True, launch_system_browser=False, download_docs=False, log_callback=None):
     from tender_search import search_tender_by_id as _search
-    return _search(tender_id=tender_id, headless=headless, launch_system_browser=launch_system_browser, log_callback=log_callback)
+    return _search(
+        tender_id=tender_id,
+        headless=headless,
+        launch_system_browser=launch_system_browser,
+        download_docs=download_docs,
+        log_callback=log_callback
+    )
 
 
 if __name__ == "__main__":

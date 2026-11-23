@@ -11,7 +11,6 @@ from config import (
 )
 from google import genai
 from google.genai import types
-from openai import OpenAI
 
 
 def solve_captcha_with_ai(
@@ -89,29 +88,59 @@ def solve_captcha_with_ai(
       model_name = QWEN_MODEL or "qwen-vl-max"
       print(f"[LOG] Sending CAPTCHA image to AI agent (Qwen - {model_name})...")
 
-      client = OpenAI(api_key=QWEN_API_KEY, base_url=QWEN_BASE_URL)
-
       with open(screenshot_path, "rb") as f:
         base64_image = base64.b64encode(f.read()).decode("utf-8")
 
-      response = client.chat.completions.create(
-          model=model_name,
-          messages=[
-              {
-                  "role": "user",
-                  "content": [
-                      {
-                          "type": "image_url",
-                          "image_url": {
-                              "url": f"data:image/png;base64,{base64_image}"
-                          },
-                      },
-                      {"type": "text", "text": prompt_text},
-                  ],
-              }
-          ],
-      )
-      raw_text = response.choices[0].message.content or ""
+      try:
+        from openai import OpenAI
+        client = OpenAI(api_key=QWEN_API_KEY, base_url=QWEN_BASE_URL)
+        response = client.chat.completions.create(
+            model=model_name,
+            messages=[
+                {
+                    "role": "user",
+                    "content": [
+                        {
+                            "type": "image_url",
+                            "image_url": {
+                                "url": f"data:image/png;base64,{base64_image}"
+                            },
+                        },
+                        {"type": "text", "text": prompt_text},
+                    ],
+                }
+            ],
+        )
+        raw_text = response.choices[0].message.content or ""
+      except Exception:
+        import requests
+        resp = requests.post(
+            f"{QWEN_BASE_URL.rstrip('/')}/chat/completions",
+            headers={
+                "Authorization": f"Bearer {QWEN_API_KEY}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "model": model_name,
+                "messages": [
+                    {
+                        "role": "user",
+                        "content": [
+                            {
+                                "type": "image_url",
+                                "image_url": {
+                                    "url": f"data:image/png;base64,{base64_image}"
+                                },
+                            },
+                            {"type": "text", "text": prompt_text},
+                        ],
+                    }
+                ],
+            },
+            timeout=30,
+        )
+        resp.raise_for_status()
+        raw_text = resp.json()["choices"][0]["message"]["content"] or ""
       cleaned = raw_text.strip().replace(" ", "").replace("`", "").replace("'", "").replace('"', "")
       if ":" in cleaned:
         cleaned = cleaned.split(":")[-1].strip()
