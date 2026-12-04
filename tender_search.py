@@ -52,7 +52,12 @@ def search_tender_by_id(
 
         try:
             log("Navigating to Active Tenders portal...")
-            page.goto(URL, timeout=60000)
+            resp = page.goto(URL, timeout=45000, wait_until="domcontentloaded")
+            if (resp and resp.status >= 400) or "announcement.html" in (page.url or "").lower():
+                return {
+                    "success": False,
+                    "error": "Portal is currently under maintenance (Announcement.html).",
+                }
 
             # Fill Tender ID
             tender_input_selector = "input#TenderId, input[name='TenderId']"

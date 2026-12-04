@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # ----------------------------------------------------------------------------
+  # 1. ConsInt Platform Web UI
+  # ----------------------------------------------------------------------------
+  consint-web:
+    build: .
+    container_name: consint_tender_platform
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8501}:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./consint_tenders.db:/app/consint_tenders.db
+      - ./downloads:/app/downloads
+      - ./exports:/app/exports
+      - ./logs:/app/logs
+    healthcheck:
+      test: ["CMD", "python", "healthcheck.py"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ----------------------------------------------------------------------------
+  # 2. Daily Incremental Cron Service
+  # ----------------------------------------------------------------------------
+  consint-cron:
+    build: .
+    container_name: consint_daily_cron
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./consint_tenders.db:/app/consint_tenders.db
+      - ./downloads:/app/downloads
+      - ./exports:/app/exports
+      - ./logs:/app/logs
+    # Runs the daily cron pipeline on startup, then sleeps or runs on loop
+    command: >
+      sh -c "while true; do
+        echo '[CRON] Triggering scheduled daily tender ingestion...';
+        python cron_daily_pipeline.py;
+        echo '[CRON] Sleeping for 24 hours...';
+        sleep 86400;
+      done"

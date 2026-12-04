@@ -3,7 +3,10 @@ import io
 import json
 import os
 import re
+import threading
+import time
 import webbrowser
+from datetime import datetime
 import pandas as pd
 import streamlit as st
 from config import AI_PROVIDER, GEMINI_MODEL, URL
@@ -11,6 +14,100 @@ from detail_parser import flatten_tender_dict
 from notifier import save_outputs, send_email_alert
 from scraper import scrape_tenders
 from tender_search import search_tender_by_id
+
+
+class _TenderBackgroundSync:
+    def __init__(self):
+        self._lock = threading.Lock()
+        self._startup_triggered = False
+        self.status = {
+            "running": False,
+            "fetched": 0,
+            "new_count": 0,
+            "finished_at": "",
+            "last_epoch": 0.0,
+            "message": "Idle",
+        }
+
+    def get_status(self):
+        with self._lock:
+            return dict(self.status)
+
+    def maybe_auto_sync(self, cooldown: int = 1800):
+        with self._lock:
+            if self.status["running"]:
+                return False
+            now = time.time()
+            if not self._startup_triggered or (now - self.status["last_epoch"]) >= cooldown:
+                self._startup_triggered = True
+                return self._start_locked()
+            return False
+
+    def trigger(self):
+        with self._lock:
+            if self.status["running"]:
+                return False
+            self._startup_triggered = True
+            return self._start_locked()
+
+    def _start_locked(self):
+        self.status.update({"running": True, "message": "Fetching newly published tenders..."})
+        threading.Thread(target=self._worker, daemon=True, name="TenderBackgroundSync").start()
+        return True
+
+    def _worker(self):
+        try:
+            fresh = scrape_tenders(limit=15, max_pages=1, extract_deep=True, download_docs=False, headless=True)
+            existing = []
+            if os.path.exists("extracted_tenders.json"):
+                try:
+                    with open("extracted_tenders.json", "r", encoding="utf-8") as f:
+                        data = json.load(f)
+                        if isinstance(data, list):
+                            existing = data
+                except Exception:
+                    pass
+
+            existing_ids = {t.get("Tender ID") for t in existing if t.get("Tender ID")}
+            fresh_ids = {t.get("Tender ID") for t in fresh if t.get("Tender ID")}
+            new_count = len([tid for tid in fresh_ids if tid not in existing_ids])
+
+            merged = list(fresh)
+            for item in existing:
+                if item.get("Tender ID") not in fresh_ids:
+                    merged.append(item)
+
+            if merged:
+                with open("extracted_tenders.json", "w", encoding="utf-8") as f:
+                    json.dump(merged, f, indent=4, ensure_ascii=False)
+                pd.DataFrame([flatten_tender_dict(t) for t in merged]).to_csv("extracted_tenders.csv", index=False, encoding="utf-8")
+                try:
+                    st.cache_data.clear()
+                except Exception:
+                    pass
+
+            with self._lock:
+                self.status.update({
+                    "running": False,
+                    "fetched": len(fresh),
+                    "new_count": new_count,
+                    "finished_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+                    "last_epoch": time.time(),
+                    "message": f"Synced {len(fresh)} latest (+{new_count} new)",
+                })
+        except Exception as e:
+            with self._lock:
+                self.status.update({
+                    "running": False,
+                    "finished_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+                    "last_epoch": time.time(),
+                    "message": f"Sync note: {str(e)[:80]}",
+                })
+
+
+@st.cache_resource
+def get_tender_sync_manager():
+    return _TenderBackgroundSync()
 
 # Page configuration
 st.set_page_config(
@@ -142,6 +239,11 @@ def get_downloaded_tenders_info():
     return info
 
 
+# Trigger automatic non-blocking background sync on startup / stale rerun
+tender_sync_mgr = get_tender_sync_manager()
+tender_sync_mgr.maybe_auto_sync()
+tender_sync_state = tender_sync_mgr.get_status()
+
 # Sidebar info
 with st.sidebar:
     st.header("⚙️ Portal & Engine Status")
@@ -149,6 +251,19 @@ with st.sidebar:
     st.markdown(f"**AI CAPTCHA Engine:** `{AI_PROVIDER.upper()}`")
     if AI_PROVIDER == "gemini":
         st.markdown(f"**Gemini Model:** `{GEMINI_MODEL}`")
+
+    st.divider()
+    st.subheader("🔄 Auto Background Sync")
+    if tender_sync_state.get("running"):
+        st.info(f"⏳ {tender_sync_state.get('message', 'Syncing...')}")
+        if st.button("🔄 Refresh View", use_container_width=True):
+            st.rerun()
+    else:
+        st.caption(f"Last Sync: `{tender_sync_state.get('finished_at') or 'Ready'}`\n\n{tender_sync_state.get('message', '')}")
+        if st.button("🚀 Sync New Tenders Now", use_container_width=True):
+            tender_sync_mgr.trigger()
+            st.toast("Background sync started for etenders.gov.in!", icon="🔄")
+            st.rerun()
 
     st.divider()
     saved_tenders = load_saved_tenders_json()
@@ -505,6 +620,11 @@ with tab_scraper:
             logs_list.append(msg)
             log_feed.caption("\n".join(logs_list[-5:]))
 
+        def scraper_progress(curr, total, msg):
+            if total and total > 0:
+                prog_bar.progress(min(1.0, curr / total))
+            status_box.info(msg)
+
         with st.spinner("Scraper pipeline active (AI CAPTCHA solving, pagination, and deep extraction)..."):
             results = scrape_tenders(
                 limit=limit_n,
@@ -512,9 +632,17 @@ with tab_scraper:
                 extract_deep=cfg_deep,
                 download_docs=cfg_download_docs,
                 log_callback=scraper_log,
+                headless=True,
+                progress_callback=scraper_progress,
             )
 
         log_feed.empty()
+        if results:
+            prog_bar.progress(1.0)
+            status_box.empty()
+        else:
+            last_err = logs_list[-1] if logs_list else "Check logs for details."
+            status_box.warning(last_err)
 
         if results:
             st.success(f"🎉 Scraping Complete! Successfully collected {len(results)} active tenders with deep nested specifications.")

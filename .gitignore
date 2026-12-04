@@ -7,9 +7,36 @@ ENV/
 __pycache__/
 *.py[cod]
 *$py.class
+*.egg-info/
+build/
+dist/
 
-# Environment variables & secrets (Protects Gemini API key & email passwords)
+# Environment variables & secrets (Protects Gemini/Qwen API keys & email passwords)
 .env
+*.env
+!.env.example
 
 # Temporary & runtime files
 temp_captcha.png
+*.log
+logs/
+master_scraper/logs/
+
+# Data files, databases, exports & downloads (keep code only in git)
+*.csv
+*.xlsx
+*.xls
+*.json
+*.db
+*.sqlite
+*.sqlite3
+*.pdf
+*.zip
+exports/
+downloads/
+master_scraper/exports/
+master_scraper/downloads/
+ungm/downloads/
+active_tenders_*
+ungm/active_procurements_*
+ungm/extracted_procurements.*
